@@ -1,0 +1,15 @@
+# Copy to /etc/systemd/system/jarvis-agent.service (if running Linux on the Acer),
+# then: sudo systemctl daemon-reload && sudo systemctl enable --now jarvis-agent
+[Unit]
+Description=Jarvis Laptop Agent
+After=network-online.target
+
+[Service]
+WorkingDirectory=/home/YOUR_USER/jarvis-project/laptop-agent
+ExecStart=/usr/bin/python3 agent.py
+Restart=always
+RestartSec=5
+EnvironmentFile=/home/YOUR_USER/jarvis-project/laptop-agent/.env
+
+[Install]
+WantedBy=multi-user.target

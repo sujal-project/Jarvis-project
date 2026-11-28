@@ -1,0 +1,23 @@
+# INSECURE FALLBACK — plain http on port 8000, for local testing only.
+# Use docker-compose.yml (with HTTPS) for the real server:
+#   docker compose -f docker-compose.http.yml up -d --build
+version: "3.9"
+services:
+  jarvis-brain:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      - TZ=${TIMEZONE:-Asia/Kolkata}      # the container clock; reminders and "what time is it" use it
+    volumes:
+      - chroma_data:/data/chroma
+      - hf_cache:/root/.cache/huggingface                 # Whisper / Kokoro models: downloaded once, not on every rebuild
+      - speaker_model:/app/pretrained_models              # the voice-recognition model
+    restart: unless-stopped
+
+volumes:
+  chroma_data:
+  hf_cache:
+  speaker_model:

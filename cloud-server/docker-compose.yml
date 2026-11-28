@@ -1,0 +1,49 @@
+# HTTPS version. Caddy sits in front of the brain, gets a free certificate
+# for your domain automatically, and is the ONLY thing exposed to the
+# internet (ports 80 + 443). The brain itself (port 8000) is no longer
+# reachable from outside, so the secret and your voice audio are encrypted.
+#
+# Before `docker compose up -d --build`:
+#   1. Point a DNS "A" record for your domain at the EC2 public IP.
+#   2. Open ports 80 and 443 (NOT 8000) in the EC2 security group.
+#   3. Put DOMAIN=jarvis.yourdomain.com in .env
+version: "3.9"
+services:
+  jarvis-brain:
+    build: .
+    expose:
+      - "8000"
+    env_file:
+      - .env
+    environment:
+      - TZ=${TIMEZONE:-Asia/Kolkata}      # the container clock; reminders and "what time is it" use it
+    volumes:
+      - chroma_data:/data/chroma
+      - hf_cache:/root/.cache/huggingface                 # Whisper / Kokoro models: downloaded once, not on every rebuild
+      - speaker_model:/app/pretrained_models              # the voice-recognition model
+      # Drop 5 to 10 recordings of yourself in ./voice_samples (any audio format) and restart: Jarvis enrolls your voice by itself.
+      # This folder is NOT in git and NOT in the image — it only exists on your server.
+      - ./voice_samples:/data/voice_samples
+    restart: unless-stopped
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      - DOMAIN=${DOMAIN:?Set DOMAIN=your.domain.com in .env}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - jarvis-brain
+
+volumes:
+  chroma_data:
+  hf_cache:
+  speaker_model:
+  caddy_data:
+  caddy_config:

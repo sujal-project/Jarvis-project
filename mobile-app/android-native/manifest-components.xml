@@ -1,0 +1,40 @@
+<service
+        android:name=".JarvisNotificationListener"
+        android:label="Jarvis Notification Access"
+        android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
+        android:exported="false">
+        <intent-filter>
+            <action android:name="android.service.notification.NotificationListenerService" />
+        </intent-filter>
+      </service>
+
+      <receiver
+        android:name=".JarvisDeviceAdminReceiver"
+        android:permission="android.permission.BIND_DEVICE_ADMIN"
+        android:exported="true">
+        <meta-data android:name="android.app.device_admin" android:resource="@xml/device_admin" />
+        <intent-filter>
+            <action android:name="android.app.action.DEVICE_ADMIN_ENABLED" />
+        </intent-filter>
+      </receiver>
+
+      <service
+        android:name=".JarvisListenerService"
+        android:foregroundServiceType="microphone"
+        android:exported="false" />
+
+      <receiver android:name=".JarvisBootReceiver" android:exported="true">
+        <intent-filter>
+            <action android:name="android.intent.action.BOOT_COMPLETED" />
+        </intent-filter>
+      </receiver>
+
+      <activity
+        android:name=".ScreenCaptureActivity"
+        android:theme="@android:style/Theme.Translucent.NoTitleBar"
+        android:exported="false" />
+
+      <service
+        android:name=".ScreenCaptureService"
+        android:foregroundServiceType="mediaProjection"
+        android:exported="false" />

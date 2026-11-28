@@ -1,0 +1,15 @@
+# Copy to /etc/systemd/system/jarvis-wake-listener.service
+# Runs alongside jarvis-agent.service — this one listens, that one executes.
+[Unit]
+Description=Jarvis Wake-Word Listener
+After=network-online.target
+
+[Service]
+WorkingDirectory=/home/YOUR_USER/jarvis-project/laptop-agent
+ExecStart=/usr/bin/python3 wake_listener.py
+Restart=always
+RestartSec=5
+EnvironmentFile=/home/YOUR_USER/jarvis-project/laptop-agent/.env
+
+[Install]
+WantedBy=multi-user.target

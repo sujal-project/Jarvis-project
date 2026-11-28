@@ -1,0 +1,4 @@
+{$DOMAIN} {
+	# Normal requests AND the Socket.IO websocket both pass through here.
+	reverse_proxy jarvis-brain:8000
+}

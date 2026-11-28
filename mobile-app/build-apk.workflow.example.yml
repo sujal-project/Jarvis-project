@@ -1,0 +1,69 @@
+# EXAMPLE ONLY - this file is deliberately NOT in .github/workflows, so it never runs in this public repository.
+# It builds your secret into the APK and uploads the APK as a downloadable file. In a PUBLIC repo anyone signed in to
+# GitHub could download that APK. To use it: copy mobile-app/ and this file (as .github/workflows/build-apk.yml)
+# into a separate PRIVATE repository, add the two secrets there, and run it from the Actions tab.
+# Builds the Jarvis phone app APK on GitHub's servers — nothing to install
+# on your own computer. Run it from the repo's Actions tab ("Run workflow").
+#
+# Before the first run, add two repository secrets
+# (Settings -> Secrets and variables -> Actions -> New repository secret):
+#   BRAIN_URL     e.g. https://jarvis.yourdomain.com   (where your server lives)
+#   BRAIN_SECRET  the same value as BRAIN_SHARED_SECRET on your server
+#
+# !! USE A PRIVATE REPOSITORY FOR THIS. The finished APK has your server
+# !! address and secret built into it (the app needs them to talk to your
+# !! server). On a PUBLIC repo, anyone logged into GitHub can download a
+# !! workflow's artifacts — which would hand them your secret.
+#
+# Honest note: written correctly by inspection but never run by me (no
+# internet in my sandbox). If a step fails, the log names it — paste it
+# to me and I'll fix it. Most likely culprits are old library versions.
+name: Build Jarvis Mobile APK
+
+on:
+  workflow_dispatch:   # manual only, on purpose — see the private-repo note above
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "18"
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "17"
+
+      - uses: android-actions/setup-android@v3
+
+      # React Native 0.74 pins this exact NDK version.
+      - name: Install NDK
+        run: sdkmanager --install "ndk;26.1.10909125"
+
+      # The small offline English voice model (~40 MB) that lets the phone hear "Jarvis" while keeping the audio, so
+      # one-breath commands can be voice-checked. If this download fails the app still builds and falls back to
+      # "say the wake word, wait for the beep, then your command".
+      - name: Download the Vosk wake-word model
+        run: |
+          curl -fL -o vosk-model.zip https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip \
+            && unzip -q vosk-model.zip -d vosk && echo "VOSK_MODEL_DIR=$PWD/vosk/vosk-model-small-en-us-0.15" >> "$GITHUB_ENV" \
+            || echo "::warning::Vosk model download failed - building without one-breath voice-checked commands"
+
+      - name: Build the APK
+        working-directory: mobile-app
+        env:
+          BRAIN_URL: ${{ secrets.BRAIN_URL }}
+          BRAIN_SECRET: ${{ secrets.BRAIN_SECRET }}
+        run: bash scripts/build_apk.sh
+
+      - name: Upload the APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: jarvis-mobile-apk
+          path: mobile-app/JarvisMobile/android/app/build/outputs/apk/release/app-release.apk
+          if-no-files-found: error
+          retention-days: 7

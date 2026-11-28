@@ -1,0 +1,1837 @@
+[
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Jarvis, open VS Code.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Launch my development workspace.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Open my code editor.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Boot up Spotify.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Open my music player.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Start Discord.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Open my browser.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Open Google Chrome.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Open the terminal.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Launch the command prompt.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Open my file manager.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Show my desktop.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Open my downloads folder.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Open my project directory.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Launch the task manager.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Open system settings.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Open my calendar.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Open my notes app.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Launch my email client.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Open the calculator.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Open Postman.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Open DBeaver.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Open GitKraken.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Open the control panel.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "App Launching & Workspaces",
+  "text": "\"Launch my database manager.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Docker & Infrastructure",
+  "text": "\"Jarvis, spin up my backend Docker containers.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Docker & Infrastructure",
+  "text": "\"Start Docker.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Docker & Infrastructure",
+  "text": "\"Run docker-compose.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Docker & Infrastructure",
+  "text": "\"Stop all running Docker containers.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Docker & Infrastructure",
+  "text": "\"Restart my local database container.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Docker & Infrastructure",
+  "text": "\"Check my running Docker containers.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Docker & Infrastructure",
+  "text": "\"Show my Docker logs.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Docker & Infrastructure",
+  "text": "\"Clean up unused Docker images.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Docker & Infrastructure",
+  "text": "\"Prune the Docker network.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Docker & Infrastructure",
+  "text": "\"Rebuild my Flask Docker image.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Docker & Infrastructure",
+  "text": "\"Rebuild my Spring Boot container.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Docker & Infrastructure",
+  "text": "\"Check if my MySQL container is running.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Docker & Infrastructure",
+  "text": "\"Spin up my Redis container.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Docker & Infrastructure",
+  "text": "\"Stop the Redis service.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Docker & Infrastructure",
+  "text": "\"Show my container resource usage.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "System Power & Security",
+  "text": "\"Jarvis, lock my workstation.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "System Power & Security",
+  "text": "\"Put my laptop to sleep.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "System Power & Security",
+  "text": "\"Shut down my computer.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "System Power & Security",
+  "text": "\"Restart my laptop.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "System Power & Security",
+  "text": "\"Log out of my profile.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "System Power & Security",
+  "text": "\"Turn off my laptop monitor.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "System Power & Security",
+  "text": "\"Wake up my workstation.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "System Power & Security",
+  "text": "\"Is the laptop locked right now?\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "System Power & Security",
+  "text": "\"Lock my computer immediately.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "System Power & Security",
+  "text": "\"Turn off the screen.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Display, Volume & Media",
+  "text": "\"Jarvis, mute my laptop.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Display, Volume & Media",
+  "text": "\"Unmute my computer.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Display, Volume & Media",
+  "text": "\"Set laptop volume to fifty percent.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Display, Volume & Media",
+  "text": "\"Turn up the laptop volume.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Display, Volume & Media",
+  "text": "\"Turn down the laptop volume.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Display, Volume & Media",
+  "text": "\"Set my laptop volume to maximum.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Display, Volume & Media",
+  "text": "\"Maximize my screen brightness.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Display, Volume & Media",
+  "text": "\"Dim my display panel.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Display, Volume & Media",
+  "text": "\"Set screen brightness to thirty percent.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Display, Volume & Media",
+  "text": "\"Turn on night light mode.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Display, Volume & Media",
+  "text": "\"Turn off night light mode.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Display, Volume & Media",
+  "text": "\"Play the next song.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Display, Volume & Media",
+  "text": "\"Pause the music.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Display, Volume & Media",
+  "text": "\"Resume playback.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Display, Volume & Media",
+  "text": "\"Skip this track.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Display, Volume & Media",
+  "text": "\"Go back to the previous song.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Display, Volume & Media",
+  "text": "\"Mute my music.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Display, Volume & Media",
+  "text": "\"What song is playing right now?\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Display, Volume & Media",
+  "text": "\"Increase display contrast.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "Display, Volume & Media",
+  "text": "\"Reset display settings.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "File & Screen Operations",
+  "text": "\"Jarvis, take a laptop screenshot.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "File & Screen Operations",
+  "text": "\"Capture my laptop screen.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "File & Screen Operations",
+  "text": "\"Snap a photo using my webcam.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "File & Screen Operations",
+  "text": "\"Take a quick picture of my room.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "File & Screen Operations",
+  "text": "\"Show me what my laptop camera sees.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "File & Screen Operations",
+  "text": "\"Clean my laptop drive.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "File & Screen Operations",
+  "text": "\"Empty the recycling bin.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "File & Screen Operations",
+  "text": "\"Clear out temporary system files.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "File & Screen Operations",
+  "text": "\"Clear my browser cache.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "File & Screen Operations",
+  "text": "\"Convert this text into a text file.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "File & Screen Operations",
+  "text": "\"Create a blank text document.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "File & Screen Operations",
+  "text": "\"Save my thoughts to a file.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "File & Screen Operations",
+  "text": "\"List files in my downloads folder.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "File & Screen Operations",
+  "text": "\"Find files larger than one gigabyte.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "File & Screen Operations",
+  "text": "\"Show my recent screenshots.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "File & Screen Operations",
+  "text": "\"Compress my logs folder into a zip file.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "File & Screen Operations",
+  "text": "\"Unzip my latest download.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "File & Screen Operations",
+  "text": "\"Show me the path of my current workspace.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "File & Screen Operations",
+  "text": "\"Delete my temporary download files.\""
+ },
+ {
+  "sec": "1. Computer Control & Workstation Automation",
+  "sub": "File & Screen Operations",
+  "text": "\"Rename my latest screenshot to daily_report.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Volume & Sounds",
+  "text": "\"Jarvis, mute my smartphone.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Volume & Sounds",
+  "text": "\"Unmute my phone.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Volume & Sounds",
+  "text": "\"Set my mobile media volume to maximum.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Volume & Sounds",
+  "text": "\"Set my phone ringer to silent.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Volume & Sounds",
+  "text": "\"Turn on vibrate mode on my phone.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Volume & Sounds",
+  "text": "\"Set my phone alarm volume to eighty percent.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Volume & Sounds",
+  "text": "\"Turn down my mobile volume.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Volume & Sounds",
+  "text": "\"Turn up my phone volume.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Volume & Sounds",
+  "text": "\"Set my phone to do not disturb mode.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Volume & Sounds",
+  "text": "\"Turn off do not disturb mode on my phone.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Screen & Display",
+  "text": "\"Jarvis, maximize my mobile screen brightness.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Screen & Display",
+  "text": "\"Dim my phone display panel.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Screen & Display",
+  "text": "\"Set my mobile brightness to ten percent.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Screen & Display",
+  "text": "\"Turn on dark mode on my phone.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Screen & Display",
+  "text": "\"Turn off dark mode on my phone.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Screen & Display",
+  "text": "\"Enable eye protection mode on my mobile.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Screen & Display",
+  "text": "\"Set my phone screen timeout to two minutes.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Screen & Display",
+  "text": "\"Keep my phone screen awake.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Screen & Display",
+  "text": "\"Lock my smartphone screen.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Screen & Display",
+  "text": "\"Wake up my phone screen.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Hardware, Battery & Status",
+  "text": "\"Jarvis, check my mobile battery status.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Hardware, Battery & Status",
+  "text": "\"What is my phone battery percentage?\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Hardware, Battery & Status",
+  "text": "\"Is my smartphone charging right now?\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Hardware, Battery & Status",
+  "text": "\"Vibrate my phone for three seconds.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Hardware, Battery & Status",
+  "text": "\"Flash my phone camera LED light.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Hardware, Battery & Status",
+  "text": "\"Turn on my mobile flashlight.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Hardware, Battery & Status",
+  "text": "\"Turn off my mobile flashlight.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Hardware, Battery & Status",
+  "text": "\"Is my phone connected to Wi-Fi?\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Hardware, Battery & Status",
+  "text": "\"Check my mobile network signal strength.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Hardware, Battery & Status",
+  "text": "\"Show my phone internal storage metrics.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Notifications & Reading",
+  "text": "\"Jarvis, read out my latest incoming notifications.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Notifications & Reading",
+  "text": "\"Do I have any unread notifications on my phone?\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Notifications & Reading",
+  "text": "\"Read my last unread SMS text message.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Notifications & Reading",
+  "text": "\"Who sent me the latest text message?\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Notifications & Reading",
+  "text": "\"Read out loud the text message I just got.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Notifications & Reading",
+  "text": "\"Clear all my phone notifications.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Notifications & Reading",
+  "text": "\"Do I have any missed calls?\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Notifications & Reading",
+  "text": "\"Read my latest WhatsApp notifications.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Notifications & Reading",
+  "text": "\"Check for any system alerts on my phone.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Notifications & Reading",
+  "text": "\"Summarize my unread phone alerts.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Device Security & Telemetry",
+  "text": "\"Jarvis, find my phone.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Device Security & Telemetry",
+  "text": "\"Where did I leave my phone?\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Device Security & Telemetry",
+  "text": "\"Make my phone ring out loud.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Device Security & Telemetry",
+  "text": "\"Jarvis, dictate my mobile location.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Device Security & Telemetry",
+  "text": "\"Where is my phone right now?\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Device Security & Telemetry",
+  "text": "\"Get my phone's current GPS coordinates.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Device Security & Telemetry",
+  "text": "\"Is my phone moving right now?\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Device Security & Telemetry",
+  "text": "\"Check if my phone is near my laptop.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Device Security & Telemetry",
+  "text": "\"Trigger an emergency alarm on my phone.\""
+ },
+ {
+  "sec": "2. Native Smartphone Link (Vivo Device Actions)",
+  "sub": "Device Security & Telemetry",
+  "text": "\"Show my phone's recent location history.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Portfolio Hidden Gate",
+  "text": "[Tap logo three times / Type secret phrase] -> Activates hidden terminal."
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Portfolio Hidden Gate",
+  "text": "\"Jarvis, authenticate my vocal print.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Portfolio Hidden Gate",
+  "text": "\"Open the stealth control terminal.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Portfolio Hidden Gate",
+  "text": "\"Close the hidden web portal panel.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Portfolio Hidden Gate",
+  "text": "\"Clear my current web session history.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Portfolio Hidden Gate",
+  "text": "\"Log me out of the portfolio gateway.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Security Ledger & Audit Logs",
+  "text": "\"Jarvis, who tried to log in today?\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Security Ledger & Audit Logs",
+  "text": "\"Show me recent website access logs.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Security Ledger & Audit Logs",
+  "text": "\"Check for any failed web entry attempts.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Security Ledger & Audit Logs",
+  "text": "\"Read out the timestamp of my last login.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Security Ledger & Audit Logs",
+  "text": "\"Are there any suspicious IP addresses in my logs?\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Security Ledger & Audit Logs",
+  "text": "\"Show me login locations from the past week.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Security Ledger & Audit Logs",
+  "text": "\"Clear my database access history.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Security Ledger & Audit Logs",
+  "text": "\"Export my website login ledger to text.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Security Ledger & Audit Logs",
+  "text": "\"Count how many successful logins occurred today.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Security Ledger & Audit Logs",
+  "text": "\"Alert me if anyone cracks the secret word.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Cloud Monitoring & Server Diagnostics",
+  "text": "\"Jarvis, check my cloud server health.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Cloud Monitoring & Server Diagnostics",
+  "text": "\"How much RAM is my AWS server using right now?\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Cloud Monitoring & Server Diagnostics",
+  "text": "\"Check the CPU usage of my EC2 instance.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Cloud Monitoring & Server Diagnostics",
+  "text": "\"How much storage is left on my AWS cloud drive?\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Cloud Monitoring & Server Diagnostics",
+  "text": "\"Is my Docker container running smoothly on AWS?\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Cloud Monitoring & Server Diagnostics",
+  "text": "\"Restart my central cloud server framework.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Cloud Monitoring & Server Diagnostics",
+  "text": "\"Show my central WebSocket traffic statistics.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Cloud Monitoring & Server Diagnostics",
+  "text": "\"Are my devices communicating properly with AWS?\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Cloud Monitoring & Server Diagnostics",
+  "text": "\"Check my cloud network latency.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Cloud Monitoring & Server Diagnostics",
+  "text": "\"Show the active logs of my cloud instance.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Device Telemetry & Mapping",
+  "text": "\"Jarvis, how many devices of access do I currently have?\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Device Telemetry & Mapping",
+  "text": "\"Show me a list of all online devices.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Device Telemetry & Mapping",
+  "text": "\"Is my Acer laptop connected to the network?\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Device Telemetry & Mapping",
+  "text": "\"Is my Vivo phone currently online?\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Device Telemetry & Mapping",
+  "text": "\"Open a map pin of my phone on my laptop screen.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Device Telemetry & Mapping",
+  "text": "\"Show me the network status of my ecosystem.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Device Telemetry & Mapping",
+  "text": "\"Disconnect all passive device sessions.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Device Telemetry & Mapping",
+  "text": "\"Ping my laptop from my phone client.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Device Telemetry & Mapping",
+  "text": "\"Ping my phone from my cloud instance.\""
+ },
+ {
+  "sec": "3. Public Web Gateway & Stealth Cloud Operations",
+  "sub": "Device Telemetry & Mapping",
+  "text": "\"Refresh my active network socket map.\""
+ },
+ {
+  "sec": "4. Remote File Management & Data Syncing",
+  "sub": "Cross-Device File Actions",
+  "text": "\"In my phone I have my resume, get it here in laptop.\""
+ },
+ {
+  "sec": "4. Remote File Management & Data Syncing",
+  "sub": "Cross-Device File Actions",
+  "text": "\"In my laptop I have my resume, show that here.\""
+ },
+ {
+  "sec": "4. Remote File Management & Data Syncing",
+  "sub": "Cross-Device File Actions",
+  "text": "\"Jarvis, transfer my latest screenshot from laptop to phone.\""
+ },
+ {
+  "sec": "4. Remote File Management & Data Syncing",
+  "sub": "Cross-Device File Actions",
+  "text": "\"Send my current project text file to my mobile storage.\""
+ },
+ {
+  "sec": "4. Remote File Management & Data Syncing",
+  "sub": "Cross-Device File Actions",
+  "text": "\"Download my recent phone audio recordings onto my laptop.\""
+ },
+ {
+  "sec": "4. Remote File Management & Data Syncing",
+  "sub": "Cross-Device File Actions",
+  "text": "\"Sync my downloads folder across my active devices.\""
+ },
+ {
+  "sec": "4. Remote File Management & Data Syncing",
+  "sub": "Cross-Device File Actions",
+  "text": "\"Upload my laptop project log files to my cloud server.\""
+ },
+ {
+  "sec": "4. Remote File Management & Data Syncing",
+  "sub": "Cross-Device File Actions",
+  "text": "\"Show my laptop file directories from my mobile screen.\""
+ },
+ {
+  "sec": "4. Remote File Management & Data Syncing",
+  "sub": "Cross-Device File Actions",
+  "text": "\"Can I view my laptop active desktop view on my phone?\""
+ },
+ {
+  "sec": "4. Remote File Management & Data Syncing",
+  "sub": "Cross-Device File Actions",
+  "text": "\"Delete the temporary transfer folder contents.\""
+ },
+ {
+  "sec": "4. Remote File Management & Data Syncing",
+  "sub": "Storage & Space Control",
+  "text": "\"Jarvis, check available storage space across all nodes.\""
+ },
+ {
+  "sec": "4. Remote File Management & Data Syncing",
+  "sub": "Storage & Space Control",
+  "text": "\"Am I running low on storage space anywhere?\""
+ },
+ {
+  "sec": "4. Remote File Management & Data Syncing",
+  "sub": "Storage & Space Control",
+  "text": "\"List files that are cluttering my local drive.\""
+ },
+ {
+  "sec": "4. Remote File Management & Data Syncing",
+  "sub": "Storage & Space Control",
+  "text": "\"Show me duplicate files across my devices.\""
+ },
+ {
+  "sec": "4. Remote File Management & Data Syncing",
+  "sub": "Storage & Space Control",
+  "text": "\"Clean out my remote transfer cache files.\""
+ },
+ {
+  "sec": "4. Remote File Management & Data Syncing",
+  "sub": "Storage & Space Control",
+  "text": "\"How large is my current long-term memory folder?\""
+ },
+ {
+  "sec": "4. Remote File Management & Data Syncing",
+  "sub": "Storage & Space Control",
+  "text": "\"Optimize my cloud storage allocation.\""
+ },
+ {
+  "sec": "4. Remote File Management & Data Syncing",
+  "sub": "Storage & Space Control",
+  "text": "\"List the five largest files on my Acer laptop.\""
+ },
+ {
+  "sec": "4. Remote File Management & Data Syncing",
+  "sub": "Storage & Space Control",
+  "text": "\"Show my storage utilization charts.\""
+ },
+ {
+  "sec": "4. Remote File Management & Data Syncing",
+  "sub": "Storage & Space Control",
+  "text": "\"Remove old text chunks from my cloud server storage.\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "General History Retrieval",
+  "text": "\"Jarvis, what did we discuss about my Spring Boot project bugs three weeks ago?\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "General History Retrieval",
+  "text": "\"Look back at the project notes I gave you 10 months ago and summarize them.\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "General History Retrieval",
+  "text": "\"What did I tell you to remember last Monday?\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "General History Retrieval",
+  "text": "\"Search my memory logs for anything related to databases.\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "General History Retrieval",
+  "text": "\"Retrieve my conversation history from last month.\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "General History Retrieval",
+  "text": "\"What was the text topic we worked on on August 24th?\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "General History Retrieval",
+  "text": "\"Did I mention anything about microservices recently?\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "General History Retrieval",
+  "text": "\"Look up my past thoughts on system architecture layout changes.\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "General History Retrieval",
+  "text": "\"What were my goals for this weekend according to our last chat?\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "General History Retrieval",
+  "text": "\"Find the solution we engineered for my last Flask deployment bug.\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "Memory Audits & Tracking",
+  "text": "\"Jarvis, how many times did I study Japanese keywords this month?\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "Memory Audits & Tracking",
+  "text": "\"Track how often I worked on my cloud project this past week.\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "Memory Audits & Tracking",
+  "text": "\"Summarize all coding errors I logged in the last thirty days.\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "Memory Audits & Tracking",
+  "text": "\"Review my diary history for any recurring technical problems.\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "Memory Audits & Tracking",
+  "text": "\"Count my total conversation logs for this calendar month.\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "Memory Audits & Tracking",
+  "text": "\"What topics have I been focusing on the most over the last 60 days?\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "Memory Audits & Tracking",
+  "text": "\"Show me a timeline of my project milestones from my memory.\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "Memory Audits & Tracking",
+  "text": "\"When was the first time I mentioned learning Go language to you?\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "Memory Audits & Tracking",
+  "text": "\"Read back my ideas about building a voice assistant from two months ago.\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "Memory Audits & Tracking",
+  "text": "\"Review my historical notes on data structure algorithms.\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "Memory Control & Maintenance",
+  "text": "\"Jarvis, archive this specific note permanently.\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "Memory Control & Maintenance",
+  "text": "\"Do not erase the conversation logs from today.\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "Memory Control & Maintenance",
+  "text": "\"Mark my current project details as protected memory.\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "Memory Control & Maintenance",
+  "text": "\"Did the rolling memory automatically delete anything today?\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "Memory Control & Maintenance",
+  "text": "\"Confirm that logs older than twelve months were purged.\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "Memory Control & Maintenance",
+  "text": "\"Manually trigger the twelve-month data cleanup script.\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "Memory Control & Maintenance",
+  "text": "\"How many old conversation rows were deleted this month?\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "Memory Control & Maintenance",
+  "text": "\"Verify the integrity of my long-term memory vault.\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "Memory Control & Maintenance",
+  "text": "\"Backup my database memory logs to a separate file folder.\""
+ },
+ {
+  "sec": "5. Long-Term Memory & Historical Retrieval (RAG)",
+  "sub": "Memory Control & Maintenance",
+  "text": "\"Is my conversation record for this year securely timestamped?\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Code Troubleshooting & Engineering",
+  "text": "\"How do I fix this lazy initialization error in my Spring Boot repository mapping?\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Code Troubleshooting & Engineering",
+  "text": "\"Explain why my Flask route is returning a 500 internal server error.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Code Troubleshooting & Engineering",
+  "text": "\"Review this SQL query string for performance bottlenecks.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Code Troubleshooting & Engineering",
+  "text": "\"Help me design an optimized schema for a relational database.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Code Troubleshooting & Engineering",
+  "text": "\"Explain the difference between authentication and authorization in simple terms.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Code Troubleshooting & Engineering",
+  "text": "\"Write a clean regular expression to parse messy text payloads.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Code Troubleshooting & Engineering",
+  "text": "\"How do I set up a robust connection pool in Go using Gin Gonic?\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Code Troubleshooting & Engineering",
+  "text": "\"Explain the structure of a multi-layer software application architecture.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Code Troubleshooting & Engineering",
+  "text": "\"How do I securely hide my sensitive API credentials in an application environment?\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Code Troubleshooting & Engineering",
+  "text": "\"Debug this JavaScript array sorting function for me.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Code Troubleshooting & Engineering",
+  "text": "\"Why is my local Docker container unable to communicate with my local database?\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Code Troubleshooting & Engineering",
+  "text": "\"Explain how positional encodings function inside a Transformer network.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Code Troubleshooting & Engineering",
+  "text": "\"What is the best way to handle global exceptions in a Java enterprise application?\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Code Troubleshooting & Engineering",
+  "text": "\"Help me refactor this nested loop to improve execution time metrics.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Code Troubleshooting & Engineering",
+  "text": "\"Explain the difference between traditional relational databases and vector databases.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Language Practice & Tokyo Interview Prep",
+  "text": "\"Let's practice conversational Japanese for my upcoming Tokyo interview loops.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Language Practice & Tokyo Interview Prep",
+  "text": "\"Translate this technical sentence into Japanese for my profile.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Language Practice & Tokyo Interview Prep",
+  "text": "\"How do I say 'I specialize in full-stack cloud applications' in professional Japanese?\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Language Practice & Tokyo Interview Prep",
+  "text": "\"Conduct a mock software engineer interview in English and Japanese.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Language Practice & Tokyo Interview Prep",
+  "text": "\"Evaluate my Japanese response for grammatical flow.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Language Practice & Tokyo Interview Prep",
+  "text": "\"Give me ten common software developer interview words in Japanese.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Language Practice & Tokyo Interview Prep",
+  "text": "\"Help me practice introducing myself to a technical hiring manager in Tokyo.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Language Practice & Tokyo Interview Prep",
+  "text": "\"Translate my project descriptions into clear, natural Japanese text phrases.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Language Practice & Tokyo Interview Prep",
+  "text": "\"Correct my pronunciation mistakes in our voice chat loop.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Language Practice & Tokyo Interview Prep",
+  "text": "\"Give me a quick quiz on basic Japanese computer terms.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Interactive Persona & Productivity Chat",
+  "text": "\"Jarvis, are you operational?\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Interactive Persona & Productivity Chat",
+  "text": "\"Give me your status breakdown in your standard character persona.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Interactive Persona & Productivity Chat",
+  "text": "\"Explain quantum computing but say it with your typical sarcastic wit.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Interactive Persona & Productivity Chat",
+  "text": "\"Analyze my daily technical progress and give me an honest evaluation.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Interactive Persona & Productivity Chat",
+  "text": "\"Summarize this long software documentation text into short human bullet points.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Interactive Persona & Productivity Chat",
+  "text": "\"Draft a professional email updates thread based on my project log updates.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Interactive Persona & Productivity Chat",
+  "text": "\"Brainstorm three unique advanced features I can add to our network infrastructure.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Interactive Persona & Productivity Chat",
+  "text": "\"Explain how an event-driven system handles real-time voice data streams.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Interactive Persona & Productivity Chat",
+  "text": "\"Give me a crisp executive brief of my technical objectives for today.\""
+ },
+ {
+  "sec": "6. AI Brain Reasoning, Personal Chat & Language",
+  "sub": "Interactive Persona & Productivity Chat",
+  "text": "\"Jarvis, keep your answers short and highly sarcastic for the next ten minutes.\""
+ },
+ {
+  "sec": "7. Smart Home & IoT Automation",
+  "sub": "Lights & Fans Controls",
+  "text": "\"Jarvis, turn off the bedroom lights.\""
+ },
+ {
+  "sec": "7. Smart Home & IoT Automation",
+  "sub": "Lights & Fans Controls",
+  "text": "\"Turn on my desk lamp lamp switch.\""
+ },
+ {
+  "sec": "7. Smart Home & IoT Automation",
+  "sub": "Lights & Fans Controls",
+  "text": "\"Extinguish the living room lights.\""
+ },
+ {
+  "sec": "7. Smart Home & IoT Automation",
+  "sub": "Lights & Fans Controls",
+  "text": "\"Is the light in my workspace turned on right now?\""
+ },
+ {
+  "sec": "7. Smart Home & IoT Automation",
+  "sub": "Lights & Fans Controls",
+  "text": "\"Jarvis, turn off the living room fan back home.\""
+ },
+ {
+  "sec": "7. Smart Home & IoT Automation",
+  "sub": "Lights & Fans Controls",
+  "text": "\"Turn on the cooling fan system.\""
+ },
+ {
+  "sec": "7. Smart Home & IoT Automation",
+  "sub": "Lights & Fans Controls",
+  "text": "\"Set the main room fan to maximum speed level.\""
+ },
+ {
+  "sec": "7. Smart Home & IoT Automation",
+  "sub": "Lights & Fans Controls",
+  "text": "\"Turn off all the lights in my house.\""
+ },
+ {
+  "sec": "7. Smart Home & IoT Automation",
+  "sub": "Lights & Fans Controls",
+  "text": "\"Turn on my entry passage walkway lights.\""
+ },
+ {
+  "sec": "7. Smart Home & IoT Automation",
+  "sub": "Lights & Fans Controls",
+  "text": "\"Dim my bedroom smart lights to twenty percent power.\""
+ },
+ {
+  "sec": "7. Smart Home & IoT Automation",
+  "sub": "System Power & Appliance Toggles",
+  "text": "\"Jarvis, isolate all domestic electrical switches.\""
+ },
+ {
+  "sec": "7. Smart Home & IoT Automation",
+  "sub": "System Power & Appliance Toggles",
+  "text": "\"Shut down power to my secondary computer monitor plug switch.\""
+ },
+ {
+  "sec": "7. Smart Home & IoT Automation",
+  "sub": "System Power & Appliance Toggles",
+  "text": "\"Turn on the power relay switch for my charging station.\""
+ },
+ {
+  "sec": "7. Smart Home & IoT Automation",
+  "sub": "System Power & Appliance Toggles",
+  "text": "\"Is the physical smart relay behind my light switch currently active?\""
+ },
+ {
+  "sec": "7. Smart Home & IoT Automation",
+  "sub": "System Power & Appliance Toggles",
+  "text": "\"Cut power completely to my home testing lab equipment.\""
+ },
+ {
+  "sec": "7. Smart Home & IoT Automation",
+  "sub": "System Power & Appliance Toggles",
+  "text": "\"Activate the smart plug switch connected to my workspace router.\""
+ },
+ {
+  "sec": "7. Smart Home & IoT Automation",
+  "sub": "System Power & Appliance Toggles",
+  "text": "\"Check if any high-power home appliances were left running today.\""
+ },
+ {
+  "sec": "7. Smart Home & IoT Automation",
+  "sub": "System Power & Appliance Toggles",
+  "text": "\"Turn off the smart switch array in my media console setup.\""
+ },
+ {
+  "sec": "7. Smart Home & IoT Automation",
+  "sub": "System Power & Appliance Toggles",
+  "text": "\"Activate the master power system relay for my home automation network.\""
+ },
+ {
+  "sec": "7. Smart Home & IoT Automation",
+  "sub": "System Power & Appliance Toggles",
+  "text": "\"Is my home smart hub gateway currently online and receiving cloud signals?\""
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "Morning Briefs & Routines",
+  "text": "\"Jarvis, read my morning brief.\""
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "Morning Briefs & Routines",
+  "text": "\"Compile my daily technical overview schedule.\""
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "Morning Briefs & Routines",
+  "text": "\"What are my primary technical objectives for today?\""
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "Morning Briefs & Routines",
+  "text": "\"Check my calendar for any scheduled mock interview panels.\""
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "Morning Briefs & Routines",
+  "text": "\"Read out my prioritized task list for this afternoon.\""
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "Morning Briefs & Routines",
+  "text": "\"Do I have any urgent code review deadlines pending today?\""
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "Morning Briefs & Routines",
+  "text": "\"Give me a quick summary of my current project milestones tracker.\""
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "Morning Briefs & Routines",
+  "text": "\"Review my daily schedule and suggest the best window for coding practice.\""
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "Morning Briefs & Routines",
+  "text": "\"Add 'Review system deployment models' to my agenda for four PM.\""
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "Morning Briefs & Routines",
+  "text": "\"Clear out my finished tasks from my daily scheduler board.\""
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "External APIs & Live Web Tracking",
+  "text": "\"Jarvis, pull my latest GitHub repository commit charts.\""
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "External APIs & Live Web Tracking",
+  "text": "\"Check for any unresolved database connection alerts on my Neon instance.\""
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "External APIs & Live Web Tracking",
+  "text": "\"What is the current local time in Tokyo, Japan right now?\""
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "External APIs & Live Web Tracking",
+  "text": "\"Check the current weather conditions in downtown Tokyo.\""
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "External APIs & Live Web Tracking",
+  "text": "\"Will it rain in my current local area within the next three hours?\""
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "External APIs & Live Web Tracking",
+  "text": "\"Get real-time traffic updates for my usual travel route.\""
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "External APIs & Live Web Tracking",
+  "text": "\"Check if my portfolio website experienced any loading latency anomalies today.\""
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "External APIs & Live Web Tracking",
+  "text": "\"Search the web for the latest patch notes regarding our Python backend dependencies.\""
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "External APIs & Live Web Tracking",
+  "text": "\"What is the current currency exchange rate between Indian Rupees and Japanese Yen?\""
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "External APIs & Live Web Tracking",
+  "text": "\"Summarize today's top software engineering news headlines into short phrases.\""
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "Automation Command Chains",
+  "text": "\"Jarvis, execute my bedtime security sequence.\" (Locks your laptop, dims phone screen, checks phone battery, and extinguishes all room smart switches at once)."
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "Automation Command Chains",
+  "text": "\"Run my deployment startup routine.\" (Spins up your cloud server network, initiates your Docker containers, opens VS Code, and confirms status)."
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "Automation Command Chains",
+  "text": "\"Trigger my deep work mode configuration.\" (Mutes your smartphone, activates do not disturb, opens your project folder, and shuffles your background coding music)."
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "Automation Command Chains",
+  "text": "\"Execute my leaving home protocol.\" (Checks your laptop lock status, captures a baseline webcam security picture, and verifies your global network tunnel is alive)."
+ },
+ {
+  "sec": "8. Daily Schedules, Tasks & Automation Chains",
+  "sub": "Automation Command Chains",
+  "text": "\"Run a complete ecosystem wellness check.\" (Scans your phone battery, laptop storage, AWS cloud memory, and Neon database states, reading out a unified diagnostic report)."
+ },
+ {
+  "sec": "9. Multi-Device Audio, Media & UI Synchronization",
+  "sub": "Cross-Device Audio Tunnels",
+  "text": "\"Jarvis, stream my laptop music playback over to my Vivo phone speaker.\""
+ },
+ {
+  "sec": "9. Multi-Device Audio, Media & UI Synchronization",
+  "sub": "Cross-Device Audio Tunnels",
+  "text": "\"Route my phone microphone audio input stream straight to my laptop recording directory.\""
+ },
+ {
+  "sec": "9. Multi-Device Audio, Media & UI Synchronization",
+  "sub": "Cross-Device Audio Tunnels",
+  "text": "\"Play my synthesized voice response text through both device speaker panels.\""
+ },
+ {
+  "sec": "9. Multi-Device Audio, Media & UI Synchronization",
+  "sub": "Cross-Device Audio Tunnels",
+  "text": "\"Mute audio output channels across my entire active hardware ecosystem.\""
+ },
+ {
+  "sec": "9. Multi-Device Audio, Media & UI Synchronization",
+  "sub": "Cross-Device Audio Tunnels",
+  "text": "\"Synchronize media playback states between my laptop and mobile clients.\""
+ },
+ {
+  "sec": "9. Multi-Device Audio, Media & UI Synchronization",
+  "sub": "Cross-Device Audio Tunnels",
+  "text": "\"Amplify my mobile device microphone gain level for clearer voice commands.\""
+ },
+ {
+  "sec": "9. Multi-Device Audio, Media & UI Synchronization",
+  "sub": "Cross-Device Audio Tunnels",
+  "text": "\"Test my cross-device audio data link latency metrics.\""
+ },
+ {
+  "sec": "9. Multi-Device Audio, Media & UI Synchronization",
+  "sub": "Cross-Device Audio Tunnels",
+  "text": "\"Switch my active speaker node from my Vivo phone to my Acer laptop hardware.\""
+ },
+ {
+  "sec": "9. Multi-Device Audio, Media & UI Synchronization",
+  "sub": "Cross-Device Audio Tunnels",
+  "text": "\"Stop streaming audio data arrays across the WebSocket highway.\""
+ },
+ {
+  "sec": "9. Multi-Device Audio, Media & UI Synchronization",
+  "sub": "Cross-Device Audio Tunnels",
+  "text": "\"Reset default input and output hardware configurations everywhere.\""
+ },
+ {
+  "sec": "9. Multi-Device Audio, Media & UI Synchronization",
+  "sub": "Custom Web Portal Dashboard Display",
+  "text": "\"Jarvis, show my active project metrics dashboard over my portfolio webpage.\""
+ },
+ {
+  "sec": "9. Multi-Device Audio, Media & UI Synchronization",
+  "sub": "Custom Web Portal Dashboard Display",
+  "text": "\"Display a clean text layout view of my system audit logs on my screen.\""
+ },
+ {
+  "sec": "9. Multi-Device Audio, Media & UI Synchronization",
+  "sub": "Custom Web Portal Dashboard Display",
+  "text": "\"Render a visual chart tracking my weekly conversation history volume metrics.\""
+ },
+ {
+  "sec": "9. Multi-Device Audio, Media & UI Synchronization",
+  "sub": "Custom Web Portal Dashboard Display",
+  "text": "\"Open a dedicated interactive panel showing my cloud server resource utilization graphs.\""
+ },
+ {
+  "sec": "9. Multi-Device Audio, Media & UI Synchronization",
+  "sub": "Custom Web Portal Dashboard Display",
+  "text": "\"Pop up a clean file viewer component to display my fetched text documents.\""
+ },
+ {
+  "sec": "9. Multi-Device Audio, Media & UI Synchronization",
+  "sub": "Custom Web Portal Dashboard Display",
+  "text": "\"Hide the active terminal interface layer and return to my public resume display.\""
+ },
+ {
+  "sec": "9. Multi-Device Audio, Media & UI Synchronization",
+  "sub": "Custom Web Portal Dashboard Display",
+  "text": "\"Toggle the dashboard interface display style from dark mode to light mode.\""
+ },
+ {
+  "sec": "9. Multi-Device Audio, Media & UI Synchronization",
+  "sub": "Custom Web Portal Dashboard Display",
+  "text": "\"Refresh the dynamic data components on my hidden web controller view window.\""
+ },
+ {
+  "sec": "9. Multi-Device Audio, Media & UI Synchronization",
+  "sub": "Custom Web Portal Dashboard Display",
+  "text": "\"Show a live timeline mapping of my remote device file transfers.\""
+ },
+ {
+  "sec": "9. Multi-Device Audio, Media & UI Synchronization",
+  "sub": "Custom Web Portal Dashboard Display",
+  "text": "\"Display my active smart home hardware switch toggle states on the screen layer.\""
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Humanized App & System Queries",
+  "text": "\"Get my workspace ready, Jarvis.\" (Triggers your local development environment app launches)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Humanized App & System Queries",
+  "text": "\"Let me see my desktop setup view.\" (Minimizes running app windows on your workstation)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Humanized App & System Queries",
+  "text": "\"Close down my current application window.\" (Simulates standard hotkey combinations to exit an app)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Humanized App & System Queries",
+  "text": "\"Can you open my recent project blueprints folder?\" (Navigates to your structural files path)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Humanized App & System Queries",
+  "text": "\"Start my database testing sandbox container.\" (Spins up a targeted testing database block)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Humanized App & System Queries",
+  "text": "\"Kill the background process loop that is frozen.\" (Forces termination of an unresponsive application string)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Humanized App & System Queries",
+  "text": "\"Check if my development server is listening on port eighty-eighty.\" (Runs an internal local network check)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Humanized App & System Queries",
+  "text": "\"Open the documentation page for my web framework.\" (Launches a targeted browser URL path)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Humanized App & System Queries",
+  "text": "\"Show me the configuration environment files for my system.\" (Opens your environment layout text)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Humanized App & System Queries",
+  "text": "\"Save my current open code editor changes.\" (Simulates a standard file save key command sequence)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Everyday Mobile Device Interactions",
+  "text": "\"Jarvis, I am stepping away, make my phone loud.\" (Exits silent mode configurations instantly)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Everyday Mobile Device Interactions",
+  "text": "\"Is my smartphone screen turned off right now?\" (Queries the display state of your mobile node)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Everyday Mobile Device Interactions",
+  "text": "\"Keep my phone completely quiet during this interview loop.\" (Enforces deep do not disturb protocols)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Everyday Mobile Device Interactions",
+  "text": "\"How much charge did my Vivo phone gain over the last hour?\" (Calculates battery charge metrics profiles)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Everyday Mobile Device Interactions",
+  "text": "\"Jarvis, alert me out loud if my battery hits full charge.\" (Sets a high-priority spoken battery threshold monitor)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Everyday Mobile Device Interactions",
+  "text": "\"Read out the content text body of my last text message again.\" (Repeats the previous transcribed SMS logs)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Everyday Mobile Device Interactions",
+  "text": "\"Vibrate my phone briefly so I know the network tunnel is working.\" (Fires a test packet down the socket link)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Everyday Mobile Device Interactions",
+  "text": "\"Is my smartphone location tracking setting active?\" (Checks the hardware status of your mobile GPS layer)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Everyday Mobile Device Interactions",
+  "text": "\"Turn off my mobile phone location sensors to save battery.\" (Disables the background telemetry scanner plugin)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Everyday Mobile Device Interactions",
+  "text": "\"Jarvis, announce incoming caller names if my phone rings.\" (Sets an alert condition for mobile call strings)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Conversational AI Prompt Alterations",
+  "text": "\"Jarvis, speak a bit slower during our Japanese practice loops.\" (Alters voice synthesis speed parameters)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Conversational AI Prompt Alterations",
+  "text": "\"Explain this algorithm logic again but use an easy human analogy.\" (Injects formatting modifications to the brain text)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Conversational AI Prompt Alterations",
+  "text": "\"Jarvis, drop the sarcastic attitude for a moment and give me direct facts.\" (Modifies your system prompt layer behavior variables)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Conversational AI Prompt Alterations",
+  "text": "\"Summarize our entire chat from the last ten minutes into a single phrase.\" (Triggers local context text evaluation loops)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Conversational AI Prompt Alterations",
+  "text": "\"Jarvis, give me a much more detailed technical breakdown of this error log.\" (Demands maximum depth from the Groq reasoning engine)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Conversational AI Prompt Alterations",
+  "text": "\"Translate my last technical thought process phrase into formal Japanese code text terms.\" (Executes bilingual structural adjustments)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Conversational AI Prompt Alterations",
+  "text": "\"Review my custom prompt settings file layout directly.\" (Reads back your current system configuration parameters)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Conversational AI Prompt Alterations",
+  "text": "\"Jarvis, give me a quick motivational boost in your unique British character tone.\" (Queries the brain for creative persona generation files)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Conversational AI Prompt Alterations",
+  "text": "\"Help me rewrite this complex logic statement so it is easier to read.\" (Refactors source code text strings via the AI engine)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Conversational AI Prompt Alterations",
+  "text": "\"Jarvis, confirm that you understand my current architectural configuration choices.\" (Validates operational system instructions)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Remote Network Telemetry Checking",
+  "text": "\"Are my local laptop commands reaching my cloud server smoothly?\" (Tests endpoint payload transmission channels)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Remote Network Telemetry Checking",
+  "text": "\"Jarvis, measure the round-trip speed of a message from my phone to AWS.\" (Logs precise WebSocket data travel timestamps)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Remote Network Telemetry Checking",
+  "text": "\"Is my proxy mask routing on Render processing requests safely?\" (Validates your Go/Gin gateway endpoint connection states)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Remote Network Telemetry Checking",
+  "text": "\"Check if my Neon PostgreSQL instance is experiencing high loading times.\" (Queries database query latency statistics logs)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Remote Network Telemetry Checking",
+  "text": "\"Jarvis, report any connection interruptions that happened while I was offline today.\" (Scans your system error logs for network dropped states)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Remote Network Telemetry Checking",
+  "text": "\"Are all three entry points currently listening for my voice fingerprint?\" (Confirms background listener activity profiles on all nodes)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Remote Network Telemetry Checking",
+  "text": "\"Show the active encryption status of my Tailscale global data tunnel connection.\" (Verifies security parameters across network boundaries)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Remote Network Telemetry Checking",
+  "text": "\"Jarvis, verify that my server IP remains untrackable from a standard web lookup.\" (Runs an internal routing validation scan)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Remote Network Telemetry Checking",
+  "text": "\"Reset the communication link between my laptop agent and the AWS hub.\" (Clears and restarts local network sockets)."
+ },
+ {
+  "sec": "10. Voice Command Variations For Everyday Conversation",
+  "sub": "Remote Network Telemetry Checking",
+  "text": "\"Jarvis, print a complete architectural diagnostic tree right onto my monitor screen.\" (Generates a clean text mapping of all connected endpoints). Because the system is powered by a semantic vector model (ChromaDB + PyTorch), you can mix and match any of these actions in natural sentence fragments. For instance, you can combine a Laptop Command with a Smart Home Toggle and a Smartphone Check in one breath:"
+ },
+ {
+  "sec": "Multi-Word Combinations",
+  "sub": null,
+  "text": "\"Jarvis, lock my workstation, confirm my mobile battery level, and extinguish the desk lamp switches before executing my bedtime routine structure layout, sir.\" Jarvis will break this long statement into distinct instruction packets, route each piece through your network pipeline, run the actions across your devices, and report back using a single natural voice response. Now that your comprehensive command inventory is complete, which core layer would you like to code next? - * -"
+ }
+]

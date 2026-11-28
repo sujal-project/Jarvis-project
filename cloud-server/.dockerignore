@@ -1,0 +1,5 @@
+# Never bake biometric recordings into the image.
+voice_samples
+.env
+.env.*
+!.env.example

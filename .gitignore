@@ -1,0 +1,33 @@
+# ===== SECRETS: never commit these =====
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+token.json
+google-credentials.json
+*.pem
+*.key
+*.keystore
+*.jks
+
+# Your voice recordings are a biometric key: never commit them.
+cloud-server/voice_samples/*
+!cloud-server/voice_samples/README.txt
+
+# ===== Generated / downloaded files =====
+.venv/
+venv/
+__pycache__/
+*.pyc
+cloud-server/pretrained_models/
+node_modules/
+.next/
+out/
+mobile-app/android/
+*.apk
+*.aab
+.DS_Store
+Thumbs.db
+tests/report_after.json

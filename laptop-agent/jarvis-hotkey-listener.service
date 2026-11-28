@@ -1,0 +1,17 @@
+# Copy to /etc/systemd/system/jarvis-hotkey-listener.service
+# Linux note: the `keyboard` library needs raw input device access, so this
+# service must run as root (or a user in the `input` group) — see ExecStart.
+[Unit]
+Description=Jarvis Hotkey Listener
+After=network-online.target
+
+[Service]
+WorkingDirectory=/home/YOUR_USER/jarvis-project/laptop-agent
+ExecStart=/usr/bin/python3 hotkey_listener.py
+Restart=always
+RestartSec=5
+User=root
+EnvironmentFile=/home/YOUR_USER/jarvis-project/laptop-agent/.env
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,990 @@
+{
+"open_vscode": [
+"open VS Code",
+"Open my code editor",
+"start the editor"
+],
+"routine_workspace": [
+"Launch my development workspace",
+"Get my workspace ready, Jarvis"
+],
+"open_spotify": [
+"Boot up Spotify",
+"Open my music player"
+],
+"open_app_laptop": [
+"Start Discord",
+"Open Google Chrome",
+"Open my file manager",
+"Launch the task manager",
+"Open system settings",
+"Open my calendar",
+"Open my notes app",
+"Launch my email client",
+"Open the calculator",
+"Open Postman",
+"Open DBeaver",
+"Open GitKraken",
+"Open the control panel",
+"Launch my database manager"
+],
+"open_browser": [
+"Open my browser"
+],
+"open_terminal": [
+"Open the terminal",
+"Launch the command prompt"
+],
+"show_desktop": [
+"Show my desktop",
+"Let me see my desktop setup view"
+],
+"open_folder": [
+"Open my downloads folder",
+"Open my project directory",
+"Can you open my recent project blueprints folder?"
+],
+"docker_up": [
+"spin up my backend Docker containers",
+"Run docker-compose"
+],
+"docker_start_engine": [
+"Start Docker"
+],
+"docker_stop_all": [
+"Stop all running Docker containers"
+],
+"docker_restart": [
+"Restart my local database container"
+],
+"docker_status": [
+"Check my running Docker containers",
+"are my containers up"
+],
+"docker_logs": [
+"Show my Docker logs"
+],
+"docker_prune_images": [
+"Clean up unused Docker images"
+],
+"docker_prune_network": [
+"Prune the Docker network"
+],
+"docker_rebuild": [
+"Rebuild my Flask Docker image",
+"Rebuild my Spring Boot container"
+],
+"docker_container_status": [
+"Check if my MySQL container is running"
+],
+"docker_container_start": [
+"Spin up my Redis container",
+"Start my database testing sandbox container"
+],
+"docker_container_stop": [
+"Stop the Redis service"
+],
+"docker_stats": [
+"Show my container resource usage"
+],
+"lock_laptop": [
+"lock my workstation",
+"Lock my computer immediately",
+"lock the screen"
+],
+"sleep_agent": [
+"Put my laptop to sleep"
+],
+"shutdown_laptop": [
+"Shut down my computer"
+],
+"reboot_laptop": [
+"Restart my laptop"
+],
+"logout_laptop": [
+"Log out of my profile"
+],
+"monitor_off": [
+"Turn off my laptop monitor",
+"Turn off the screen"
+],
+"wake_laptop": [
+"Wake up my workstation"
+],
+"laptop_lock_state": [
+"Is the laptop locked right now?"
+],
+"laptop_mute": [
+"mute my laptop",
+"Mute my music"
+],
+"laptop_unmute": [
+"Unmute my computer"
+],
+"laptop_volume_set": [
+"Set laptop volume to fifty percent",
+"Set my laptop volume to maximum"
+],
+"laptop_volume_up": [
+"Turn up the laptop volume"
+],
+"laptop_volume_down": [
+"Turn down the laptop volume"
+],
+"laptop_brightness_set": [
+"Maximize my screen brightness",
+"Dim my display panel",
+"Set screen brightness to thirty percent"
+],
+"night_light": [
+"Turn on night light mode",
+"Turn off night light mode"
+],
+"media_next": [
+"Play the next song",
+"Skip this track"
+],
+"media_play_pause": [
+"Pause the music",
+"Resume playback"
+],
+"media_prev": [
+"Go back to the previous song"
+],
+"now_playing": [
+"What song is playing right now?"
+],
+"display_contrast": [
+"Increase display contrast"
+],
+"display_reset": [
+"Reset display settings"
+],
+"capture_screen": [
+"take a laptop screenshot",
+"Capture my laptop screen",
+"grab the screen"
+],
+"capture_webcam": [
+"Snap a photo using my webcam"
+],
+"secure_perimeter": [
+"Take a quick picture of my room"
+],
+"describe_webcam": [
+"Show me what my laptop camera sees"
+],
+"clean_drive": [
+"Clean my laptop drive"
+],
+"empty_recycle_bin": [
+"Empty the recycling bin"
+],
+"clear_temp": [
+"Clear out temporary system files"
+],
+"clear_browser_cache": [
+"Clear my browser cache"
+],
+"text_to_file": [
+"Convert this text into a text file",
+"Save my thoughts to a file"
+],
+"create_blank_text": [
+"Create a blank text document"
+],
+"list_downloads": [
+"List files in my downloads folder"
+],
+"find_large_files": [
+"Find files larger than one gigabyte"
+],
+"recent_screenshots": [
+"Show my recent screenshots"
+],
+"zip_folder": [
+"Compress my logs folder into a zip file"
+],
+"unzip_latest": [
+"Unzip my latest download"
+],
+"workspace_path": [
+"Show me the path of my current workspace"
+],
+"delete_temp_downloads": [
+"Delete my temporary download files"
+],
+"rename_latest_screenshot": [
+"Rename my latest screenshot to daily_report"
+],
+"mute_volume": [
+"mute my smartphone"
+],
+"unmute_volume": [
+"Unmute my phone"
+],
+"max_volume": [
+"Set my mobile media volume to maximum"
+],
+"ringer_silent": [
+"Set my phone ringer to silent"
+],
+"ringer_vibrate": [
+"Turn on vibrate mode on my phone"
+],
+"alarm_volume_set": [
+"Set my phone alarm volume to eighty percent"
+],
+"volume_down": [
+"Turn down my mobile volume"
+],
+"volume_up": [
+"Turn up my phone volume"
+],
+"dnd_on": [
+"Set my phone to do not disturb mode",
+"Keep my phone completely quiet during this interview loop"
+],
+"dnd_off": [
+"Turn off do not disturb mode on my phone"
+],
+"max_brightness": [
+"maximize my mobile screen brightness"
+],
+"min_brightness": [
+"Dim my phone display panel"
+],
+"brightness_set": [
+"Set my mobile brightness to ten percent"
+],
+"dark_mode": [
+"Turn on dark mode on my phone",
+"Turn off dark mode on my phone"
+],
+"eye_protection": [
+"Enable eye protection mode on my mobile"
+],
+"screen_timeout": [
+"Set my phone screen timeout to two minutes"
+],
+"keep_awake": [
+"Keep my phone screen awake"
+],
+"lock_phone": [
+"Lock my smartphone screen"
+],
+"wake_screen": [
+"Wake up my phone screen"
+],
+"get_battery": [
+"check my mobile battery status",
+"What is my phone battery percentage?",
+"Is my smartphone charging right now?",
+"how much battery is left on my phone"
+],
+"vibrate": [
+"Vibrate my phone for three seconds",
+"Vibrate my phone briefly so I know the network tunnel is working"
+],
+"camera_led": [
+"Flash my phone camera LED light"
+],
+"flashlight_on": [
+"Turn on my mobile flashlight"
+],
+"flashlight_off": [
+"Turn off my mobile flashlight"
+],
+"check_wifi": [
+"Is my phone connected to Wi-Fi?"
+],
+"check_signal": [
+"Check my mobile network signal strength"
+],
+"phone_storage": [
+"Show my phone internal storage metrics"
+],
+"read_notifications": [
+"read out my latest incoming notifications",
+"Do I have any unread notifications on my phone?",
+"Read my latest WhatsApp notifications",
+"Check for any system alerts on my phone",
+"Summarize my unread phone alerts"
+],
+"read_sms": [
+"Read my last unread SMS text message",
+"Who sent me the latest text message?",
+"Read out loud the text message I just got",
+"Read out the content text body of my last text message again"
+],
+"clear_notifications": [
+"Clear all my phone notifications"
+],
+"missed_calls": [
+"Do I have any missed calls?"
+],
+"ring_phone": [
+"find my phone",
+"Make my phone ring out loud",
+"Trigger an emergency alarm on my phone"
+],
+"phone_where": [
+"Where did I leave my phone?",
+"dictate my mobile location",
+"Where is my phone right now?",
+"Get my phone's current GPS coordinates"
+],
+"get_accelerometer": [
+"Is my phone moving right now?"
+],
+"phone_near_laptop": [
+"Check if my phone is near my laptop"
+],
+"location_history": [
+"Show my phone's recent location history"
+],
+"verify_session": [
+"authenticate my vocal print"
+],
+"portal_open": [
+"Open the stealth control terminal"
+],
+"portal_close": [
+"Close the hidden web portal panel",
+"Clear my current web session history",
+"Log me out of the portfolio gateway",
+"Hide the active terminal interface layer and return to my public resume display"
+],
+"who_logged_in": [
+"who tried to log in today?",
+"Show me recent website access logs"
+],
+"ledger_failed": [
+"Check for any failed web entry attempts"
+],
+"ledger_last_login": [
+"Read out the timestamp of my last login"
+],
+"ledger_suspicious": [
+"Are there any suspicious IP addresses in my logs?"
+],
+"ledger_locations": [
+"Show me login locations from the past week"
+],
+"clear_access_logs": [
+"Clear my database access history"
+],
+"ledger_export": [
+"Export my website login ledger to text"
+],
+"ledger_count_today": [
+"Count how many successful logins occurred today"
+],
+"watch_portal_on": [
+"Alert me if anyone cracks the secret word"
+],
+"server_stats": [
+"check my cloud server health",
+"Is my Docker container running smoothly on AWS?"
+],
+"server_ram": [
+"How much RAM is my AWS server using right now?"
+],
+"server_cpu": [
+"Check the CPU usage of my EC2 instance"
+],
+"server_disk": [
+"How much storage is left on my AWS cloud drive?"
+],
+"restart_server": [
+"Restart my central cloud server framework"
+],
+"ws_stats": [
+"Show my central WebSocket traffic statistics"
+],
+"ping_devices": [
+"Are my devices communicating properly with AWS?",
+"Ping my laptop from my phone client",
+"Ping my phone from my cloud instance",
+"Test my cross-device audio data link latency metrics",
+"measure the round-trip speed of a message from my phone to AWS"
+],
+"cloud_latency": [
+"Check my cloud network latency"
+],
+"cloud_logs": [
+"Show the active logs of my cloud instance"
+],
+"device_count": [
+"how many devices of access do I currently have?",
+"Show me a list of all online devices"
+],
+"device_online": [
+"Is my Acer laptop connected to the network?",
+"Is my Vivo phone currently online?"
+],
+"phone_pin_on_laptop": [
+"Open a map pin of my phone on my laptop screen"
+],
+"ecosystem_status": [
+"Show me the network status of my ecosystem",
+"Are all three entry points currently listening for my voice fingerprint?",
+"print a complete architectural diagnostic tree right onto my monitor screen"
+],
+"terminate_sessions": [
+"Disconnect all passive device sessions"
+],
+"refresh_socket_map": [
+"Refresh my active network socket map"
+],
+"send_resume_to_laptop": [
+"In my phone I have my resume, get it here in laptop"
+],
+"send_resume_to_phone": [
+"In my laptop I have my resume, show that here"
+],
+"send_latest_screenshot_to_phone": [
+"transfer my latest screenshot from laptop to phone"
+],
+"send_project_file_to_phone": [
+"Send my current project text file to my mobile storage"
+],
+"send_recordings_to_laptop": [
+"Download my recent phone audio recordings onto my laptop"
+],
+"sync_downloads_to_phone": [
+"Sync my downloads folder across my active devices"
+],
+"upload_logs_to_cloud": [
+"Upload my laptop project log files to my cloud server"
+],
+"list_laptop_dirs": [
+"Show my laptop file directories from my mobile screen"
+],
+"laptop_view_to_phone": [
+"Can I view my laptop active desktop view on my phone?"
+],
+"clear_transfer_folder": [
+"Delete the temporary transfer folder contents",
+"Clean out my remote transfer cache files"
+],
+"storage_all_nodes": [
+"check available storage space across all nodes"
+],
+"storage_low_check": [
+"Am I running low on storage space anywhere?"
+],
+"clutter_files": [
+"List files that are cluttering my local drive"
+],
+"find_duplicates": [
+"Show me duplicate files across my devices"
+],
+"check_lifetime_storage": [
+"How large is my current long-term memory folder?",
+"How full is my lifetime memory"
+],
+"storage_optimize": [
+"Optimize my cloud storage allocation"
+],
+"largest_files": [
+"List the five largest files on my Acer laptop"
+],
+"ui_cloud_graphs": [
+"Show my storage utilization charts",
+"Open a dedicated interactive panel showing my cloud server resource utilization graphs"
+],
+"memory_purge_now": [
+"Remove old text chunks from my cloud server storage",
+"Manually trigger the twelve-month data cleanup script"
+],
+"memory_topic_count": [
+"how many times did I study Japanese keywords this month?",
+"Track how often I worked on my cloud project this past week"
+],
+"memory_count": [
+"Count my total conversation logs for this calendar month"
+],
+"memory_top_topics": [
+"What topics have I been focusing on the most over the last 60 days?"
+],
+"memory_timeline": [
+"Show me a timeline of my project milestones from my memory"
+],
+"memory_first_mention": [
+"When was the first time I mentioned learning Go language to you?"
+],
+"remember_forever": [
+"archive this specific note permanently",
+"Mark my current project details as protected memory",
+"Remember forever my deployment checklist"
+],
+"memory_protect": [
+"Do not erase the conversation logs from today"
+],
+"memory_purge_report": [
+"Did the rolling memory automatically delete anything today?",
+"Confirm that logs older than twelve months were purged",
+"How many old conversation rows were deleted this month?"
+],
+"memory_integrity": [
+"Verify the integrity of my long-term memory vault",
+"Is my conversation record for this year securely timestamped?"
+],
+"memory_backup": [
+"Backup my database memory logs to a separate file folder"
+],
+"japanese_mode_on": [
+"Let's practice conversational Japanese for my upcoming Tokyo interview loops",
+"Conduct a mock software engineer interview in English and Japanese",
+"Evaluate my Japanese response for grammatical flow",
+"Give me ten common software developer interview words in Japanese",
+"Correct my pronunciation mistakes in our voice chat loop"
+],
+"today_objectives": [
+"Give me a crisp executive brief of my technical objectives for today",
+"What are my primary technical objectives for today?",
+"Read out my prioritized task list for this afternoon"
+],
+"persona_set": [
+"keep your answers short and highly sarcastic for the next ten minutes",
+"drop the sarcastic attitude for a moment and give me direct facts"
+],
+"light_off": [
+"turn off the bedroom lights",
+"Extinguish the living room lights"
+],
+"light_on": [
+"Turn on my desk lamp lamp switch",
+"Turn on my entry passage walkway lights"
+],
+"home_state": [
+"Is the light in my workspace turned on right now?",
+"Is the physical smart relay behind my light switch currently active?",
+"Check if any high-power home appliances were left running today"
+],
+"fan_off": [
+"turn off the living room fan back home"
+],
+"fan_on": [
+"Turn on the cooling fan system"
+],
+"fan_speed": [
+"Set the main room fan to maximum speed level"
+],
+"lights_all_off": [
+"Turn off all the lights in my house"
+],
+"light_dim": [
+"Dim my bedroom smart lights to twenty percent power"
+],
+"home_power_all_off": [
+"isolate all domestic electrical switches"
+],
+"plug_off": [
+"Shut down power to my secondary computer monitor plug switch",
+"Cut power completely to my home testing lab equipment",
+"Turn off the smart switch array in my media console setup"
+],
+"plug_on": [
+"Turn on the power relay switch for my charging station",
+"Activate the smart plug switch connected to my workspace router",
+"Activate the master power system relay for my home automation network"
+],
+"hub_status": [
+"Is my home smart hub gateway currently online and receiving cloud signals?"
+],
+"morning_brief": [
+"read my morning brief",
+"Compile my daily technical overview schedule"
+],
+"check_calendar": [
+"Check my calendar for any scheduled mock interview panels"
+],
+"urgent_deadlines": [
+"Do I have any urgent code review deadlines pending today?"
+],
+"milestones_summary": [
+"Give me a quick summary of my current project milestones tracker"
+],
+"code_window": [
+"Review my daily schedule and suggest the best window for coding practice"
+],
+"add_calendar_event": [
+"Add 'Review system deployment models' to my agenda for four PM"
+],
+"clear_done_todos": [
+"Clear out my finished tasks from my daily scheduler board"
+],
+"github_commits": [
+"pull my latest GitHub repository commit charts"
+],
+"neon_alerts": [
+"Check for any unresolved database connection alerts on my Neon instance"
+],
+"world_time": [
+"What is the current local time in Tokyo, Japan right now?"
+],
+"rain_forecast": [
+"Check the current weather conditions in downtown Tokyo",
+"Will it rain in my current local area within the next three hours?"
+],
+"traffic_info": [
+"Get real-time traffic updates for my usual travel route"
+],
+"portfolio_latency": [
+"Check if my portfolio website experienced any loading latency anomalies today"
+],
+"fx_rate": [
+"What is the current currency exchange rate between Indian Rupees and Japanese Yen?"
+],
+"tech_news": [
+"Summarize today's top software engineering news headlines into short phrases"
+],
+"routine_bedtime": [
+"execute my bedtime security sequence",
+"lock my workstation, confirm my mobile battery level, and extinguish the desk lamp switches before executing my bedtime routine structure layout, sir.\" Jarvis will break this long statement into distinct instruction packets, route each piece through your network pipeline, run the actions across your devices, and report back using a single natural voice response. Now that your comprehensive command inventory is complete, which core layer would you like to code next? - * -"
+],
+"routine_deployment": [
+"Run my deployment startup routine"
+],
+"routine_deep_work": [
+"Trigger my deep work mode configuration"
+],
+"routine_leaving": [
+"Execute my leaving home protocol"
+],
+"routine_wellness": [
+"Run a complete ecosystem wellness check"
+],
+"audio_stream_unsupported": [
+"stream my laptop music playback over to my Vivo phone speaker",
+"Stop streaming audio data arrays across the WebSocket highway"
+],
+"record_phone_audio": [
+"Route my phone microphone audio input stream straight to my laptop recording directory"
+],
+"dual_speakers": [
+"Play my synthesized voice response text through both device speaker panels"
+],
+"mute_all_devices": [
+"Mute audio output channels across my entire active hardware ecosystem"
+],
+"sync_media_all": [
+"Synchronize media playback states between my laptop and mobile clients"
+],
+"mic_gain_set": [
+"Amplify my mobile device microphone gain level for clearer voice commands"
+],
+"speaker_node_set": [
+"Switch my active speaker node from my Vivo phone to my Acer laptop hardware"
+],
+"audio_reset": [
+"Reset default input and output hardware configurations everywhere"
+],
+"ui_dashboard": [
+"show my active project metrics dashboard over my portfolio webpage"
+],
+"ui_audit_logs": [
+"Display a clean text layout view of my system audit logs on my screen"
+],
+"ui_chart_conversations": [
+"Render a visual chart tracking my weekly conversation history volume metrics"
+],
+"ui_file_viewer": [
+"Pop up a clean file viewer component to display my fetched text documents"
+],
+"ui_theme_toggle": [
+"Toggle the dashboard interface display style from dark mode to light mode"
+],
+"ui_refresh": [
+"Refresh the dynamic data components on my hidden web controller view window"
+],
+"ui_transfer_timeline": [
+"Show a live timeline mapping of my remote device file transfers"
+],
+"ui_smart_home": [
+"Display my active smart home hardware switch toggle states on the screen layer"
+],
+"close_window": [
+"Close down my current application window"
+],
+"kill_frozen_process": [
+"Kill the background process loop that is frozen"
+],
+"check_port": [
+"Check if my development server is listening on port eighty-eighty"
+],
+"open_docs": [
+"Open the documentation page for my web framework"
+],
+"show_env_files": [
+"Show me the configuration environment files for my system"
+],
+"save_file": [
+"Save my current open code editor changes"
+],
+"ringer_normal": [
+"I am stepping away, make my phone loud"
+],
+"phone_screen_state": [
+"Is my smartphone screen turned off right now?"
+],
+"battery_history": [
+"How much charge did my Vivo phone gain over the last hour?"
+],
+"battery_full_alert_on": [
+"alert me out loud if my battery hits full charge"
+],
+"location_status": [
+"Is my smartphone location tracking setting active?"
+],
+"location_settings": [
+"Turn off my mobile phone location sensors to save battery"
+],
+"call_announce_on": [
+"announce incoming caller names if my phone rings"
+],
+"speech_rate_set": [
+"speak a bit slower during our Japanese practice loops"
+],
+"summarize_chat": [
+"Summarize our entire chat from the last ten minutes into a single phrase"
+],
+"detail_next": [
+"give me a much more detailed technical breakdown of this error log"
+],
+"review_prompt": [
+"Review my custom prompt settings file layout directly"
+],
+"ping_check": [
+"Are my local laptop commands reaching my cloud server smoothly?"
+],
+"proxy_status": [
+"Is my proxy mask routing on Render processing requests safely?"
+],
+"neon_status": [
+"Check if my Neon PostgreSQL instance is experiencing high loading times"
+],
+"connection_report": [
+"report any connection interruptions that happened while I was offline today"
+],
+"tailscale_status": [
+"Show the active encryption status of my Tailscale global data tunnel connection"
+],
+"ip_exposure": [
+"verify that my server IP remains untrackable from a standard web lookup"
+],
+"reset_link": [
+"Reset the communication link between my laptop agent and the AWS hub"
+],
+"ac_on": [
+"Turn on the air conditioning"
+],
+"add_reminder": [
+"Remind me on 10 October at noon to call the bank"
+],
+"add_todo": [
+"Add review PR to my to-do list",
+"put buy milk on my list"
+],
+"backup_workspace": [
+"Back up my workspace"
+],
+"call_announce_off": [
+"Stop announcing callers"
+],
+"change_wake_word": [
+"From today your name is Max"
+],
+"check_disk": [
+"How much disk space does my laptop have left"
+],
+"check_email": [
+"Read my latest email",
+"any new mail"
+],
+"check_memory": [
+"How much RAM is my laptop using"
+],
+"check_sensor": [
+"What's the temperature at home"
+],
+"check_weather": [
+"What's the weather",
+"is it hot outside",
+"what's it like outside"
+],
+"close_editors": [
+"Close VS Code"
+],
+"complete_todo": [
+"Mark review PR as done"
+],
+"cpu_usage": [
+"What's my laptop CPU usage"
+],
+"create_document": [
+"Create a Word document about my project"
+],
+"describe_habits": [
+"What habits have you noticed"
+],
+"describe_phone_screen": [
+"What's on my phone screen"
+],
+"describe_screen": [
+"Describe my laptop screen"
+],
+"docker_down": [
+"Take down my compose project"
+],
+"ec2_health": [
+"Is the server alive"
+],
+"edit_document": [
+"Add a section about deployment to that document"
+],
+"edit_existing_file_laptop": [
+"Edit resume.docx and add my new project"
+],
+"edit_existing_file_phone": [
+"Edit the file on my phone"
+],
+"find_nearest_place": [
+"Find the nearest pharmacy"
+],
+"get_directions": [
+"Directions to Pune"
+],
+"get_location": [
+"Get my phone's location"
+],
+"git_log": [
+"Show my latest commits"
+],
+"git_push": [
+"Push my code"
+],
+"hardware_ids": [
+"List my device IDs"
+],
+"japanese_mode_off": [
+"Switch back to English"
+],
+"lab_mode_off": [
+"Exit lab mode"
+],
+"lab_mode_on": [
+"Enter lab mode"
+],
+"leaving_home_scene": [
+"Run the leaving-home power cut"
+],
+"lights_all_on": [
+"Turn on all the lights"
+],
+"list_guests": [
+"Who has guest access"
+],
+"list_reminders": [
+"List my reminders"
+],
+"list_todos": [
+"List my to-dos",
+"what do I still need to do"
+],
+"mouse_control": [
+"Double click"
+],
+"note_correction": [
+"No, that's wrong — I meant Docker"
+],
+"open_app_phone": [
+"Open YouTube on my phone"
+],
+"open_maps_directions": [
+"Open directions to Pune on my phone"
+],
+"open_maps_search": [
+"Open maps for a pharmacy"
+],
+"panic_beacon": [
+"Panic alarm on my phone"
+],
+"phone_diagnostics": [
+"Run a phone health check"
+],
+"plug_toggle": [
+"Toggle the smart plug"
+],
+"purge_access_logs": [
+"Purge old access logs"
+],
+"redeploy_render": [
+"Redeploy the Render proxy"
+],
+"reset_session_timer": [
+"Reset the lab timer"
+],
+"revoke_guest_access": [
+"Remove access for Rahul"
+],
+"run_build": [
+"Run the build"
+],
+"run_tests": [
+"Run my tests"
+],
+"search_in_app_laptop": [
+"Search YouTube for lo-fi music"
+],
+"search_in_app_phone": [
+"Search Amazon for a keyboard on my phone"
+],
+"send_email": [
+"Email Mom saying I'll be late",
+"write an email to my professor"
+],
+"send_phone_alert": [
+"Send an alert to my phone"
+],
+"show_location": [
+"Where is Kyoto Station"
+],
+"smart_unknown": [
+"Turn on the garden light (a name he doesn't know)"
+],
+"start_guest_enrollment": [
+"I want to give access to Rahul"
+],
+"start_translation_mode": [
+"Start translation mode"
+],
+"stop_ring": [
+"Stop ringing"
+],
+"stop_translation_mode": [
+"Translation mode off"
+],
+"toggle_flashlight": [
+"Pulse my flashlight"
+],
+"type_text": [
+"Type hello world"
+],
+"ui_hide_terminal": [
+"Hide the terminal"
+],
+"volume_set": [
+"Set my phone volume to forty percent"
+],
+"watch_portal_off": [
+"Stop alerting me about the portal"
+],
+"ai_budget_status": [
+"how much free AI allowance do I have left today",
+"how many searches are left this month",
+"am I close to my groq limit"
+]
+}
