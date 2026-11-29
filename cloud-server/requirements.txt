@@ -11,10 +11,13 @@ psycopg2-binary==2.9.9
 speechbrain==1.0.1
 torch==2.3.1
 torchaudio==2.3.1
+# transformers 5.x needs PyTorch 2.6+, but this server runs 2.3.1. Keep these two pinned.
+transformers==4.44.2
+huggingface_hub<1.0
 numpy==1.26.4
-kokoro>=0.7.9
+kokoro==0.9.4
 soundfile==0.12.1
-misaki[en,ja]>=0.7.9
+misaki[en,ja]==0.9.4
 pydub==0.25.1
 google-api-python-client==2.140.0
 google-auth==2.34.0
