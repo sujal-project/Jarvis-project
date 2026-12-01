@@ -93,7 +93,9 @@ def test_network_failure_gives_an_honest_note_not_a_silent_guess(app_module):
         note = ws.context_for("what's the news")
         assert "NOT available" in note and "do not guess" in note
         ws.requests.post = lambda *a, **k: _Resp(200, {"results": []})
-        assert ws.context_for("zzz") == ""                     # no results is not an outage: answer normally
+        none_note = ws.context_for("zzz")                      # searched fine, found nothing: not an outage ...
+        assert "NOT available" not in none_note                # ... so it is NOT reported as one
+        assert "found nothing useful" in none_note and "can be answered normally" in none_note   # but recent-facts questions are not guessed
     finally:
         requests.post = real
 

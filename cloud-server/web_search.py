@@ -101,12 +101,16 @@ _UNAVAILABLE = {
                    "information, say plainly that you can't check it at the moment — do not guess.",
     "bad_key": "Live web search is NOT available: the Tavily key in the settings is invalid. If the question needs current information, "
                "say you can't check it and that the search key needs fixing.",
+    "none": "Live web search ran but found nothing useful for this question. If the answer depends on current events or recent facts "
+            "(who holds an office now, prices, scores, news), say plainly that you couldn't find it — do not guess from memory, your "
+            "training data is out of date. A question that does not depend on anything recent can be answered normally.",
 }
 
 
 def context_for(query: str) -> str:
     """What to put in front of the AI for this question: the results, or an honest note that search is down."""
     results, status = search_ex(query)
+    print(f"web search: status={status} results={len(results or [])}", flush=True)   # numbers only: shows WHY an answer was or wasn't grounded
     if results:
         return format_for_prompt(results)
     return _UNAVAILABLE.get(status, "")

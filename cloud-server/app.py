@@ -97,6 +97,22 @@ def _json_errors(e):
     return jsonify({"reply": "Something went wrong on my side, sir."}), 500
 
 
+@app.before_request
+def _start_timer():
+    g._t0 = time.time()
+
+
+@app.after_request
+def _log_command_time(resp):
+    """One line per command: how long the whole thing took on the server (shows what is slow: voice check, search, speech)."""
+    try:
+        if request.path == "/command" and hasattr(g, "_t0"):
+            print(f"command: HTTP {resp.status_code} in {time.time() - g._t0:.1f}s", flush=True)
+    except Exception:  # noqa: BLE001
+        pass
+    return resp
+
+
 
 def _cors_origins():
     """Browsers are not supposed to open this socket at all (only your own
@@ -1688,10 +1704,24 @@ def _identify_from_wav(wav_path: str) -> dict:
     deletes it itself once truly done with it.
     """
     try:
-        return voice_auth.identify(wav_path)
+        result = voice_auth.identify(wav_path)
     except RuntimeError:
         # No owner voiceprint enrolled yet (voice_auth.enroll() never run).
-        return {"role": None, "name": None, "allowed_intents": None, "score": 0.0}
+        result = {"role": None, "name": None, "allowed_intents": None, "score": 0.0}
+    _log_voice_check(wav_path, result)
+    return result
+
+
+def _log_voice_check(wav_path: str, result: dict) -> None:
+    """One line per voice decision in the server log: how close this voice was to the owner's voiceprint.
+    Numbers only (no audio, no text, no secrets). Shows WHY a rejection happened and how to tune it."""
+    try:
+        status = voice_auth.owner_status() or {}
+        print(f"voice check: role={result.get('role')} score={float(result.get('score') or 0):.2f} "
+              f"threshold={float(status.get('threshold') or 0):.2f} seconds={voice_auth.audio_seconds(wav_path):.1f} "
+              f"reason={result.get('reason') or '-'}", flush=True)
+    except Exception:  # noqa: BLE001  (logging must never break a command)
+        pass
 
 
 

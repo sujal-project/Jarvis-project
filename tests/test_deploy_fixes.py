@@ -81,3 +81,31 @@ def test_gitignore_protects_secrets_and_generated_files():
                  "cloud-server/voice_samples/*"):
         assert must in lines, must
     assert "!.env.example" in lines          # the example file stays in the repo
+
+
+def test_speech_libraries_are_pinned_to_versions_that_work_with_torch_231():
+    req = _read("cloud-server", "requirements.txt").splitlines()
+    for must in ("transformers==4.44.2", "huggingface_hub<1.0", "kokoro==0.9.4", "misaki[en,ja]==0.9.4", "torch==2.3.1"):
+        assert must in req, must
+
+
+def test_wake_listener_has_a_debug_switch():
+    src = _read("laptop-agent", "wake_listener.py")
+    assert 'WAKE_DEBUG = os.getenv("WAKE_DEBUG", "0") == "1"' in src
+    assert "(debug) mic level" in src
+
+
+def test_server_logs_every_voice_decision_with_its_score():
+    src = _read("cloud-server", "app.py")
+    assert "def _log_voice_check" in src and "voice check: role=" in src
+
+
+def test_laptop_listener_plays_replies_with_the_windows_player():
+    src = _read("laptop-agent", "wake_listener.py")
+    assert "winsound.PlaySound(path, winsound.SND_FILENAME)" in src and "import sys" in src
+
+
+def test_an_empty_web_search_is_never_answered_from_memory():
+    src = _read("cloud-server", "web_search.py")
+    assert '"none":' in src and "do not guess from memory" in src
+    assert 'print(f"web search: status={status}' in src

@@ -15,8 +15,10 @@ that first time; after that it runs fully offline for transcription itself
 """
 import io
 import os
+import queue
 import time
 import base64
+import sys
 import tempfile
 import wave
 
@@ -28,6 +30,7 @@ from faster_whisper import WhisperModel
 
 load_dotenv()
 import device_auth      # this laptop's own name / id / secret (paired), or the shared secret (old setups)
+import wake_logic       # wake-word matching, silence trimming and the background recorder (tested separately)
 
 BRAIN_URL = os.getenv("BRAIN_URL")
 BRAIN_SHARED_SECRET = device_auth.secret()
@@ -46,8 +49,15 @@ CHUNK_SECONDS = 4
 # noisy and it keeps recording too long, lower it if it still cuts you off.
 SPEECH_RMS_THRESHOLD = float(os.getenv("SPEECH_RMS_THRESHOLD", "400"))
 MAX_EXTRA_CHUNKS = 2
+# Set WAKE_DEBUG=1 to print EVERYTHING the listener hears, not only commands that start with the wake word.
+# (Handy to see whether the microphone works and how the speech model spells "Jarvis".)
+WAKE_DEBUG = os.getenv("WAKE_DEBUG", "0") == "1"
 
-_model = WhisperModel("tiny.en", device="cpu", compute_type="int8")
+# "base.en" hears much better than "tiny.en" (the first run downloads ~140 MB). Set WAKE_MODEL=tiny.en if it is too slow.
+WAKE_MODEL = os.getenv("WAKE_MODEL", "base.en")
+# A short hint of the words you really say. It makes the speech model spell "Jarvis" right far more often.
+WAKE_PROMPT = os.getenv("WAKE_PROMPT", "Hey Jarvis. Jarvis, open Chrome. Jarvis, take a screenshot. Jarvis, set a reminder.")
+_model = WhisperModel(WAKE_MODEL, device="cpu", compute_type="int8")
 
 # Live translation mode: once the server confirms this is active, every
 # recognized chunk gets sent straight through with no wake word needed —
@@ -98,8 +108,15 @@ def _to_wav_bytes(audio: np.ndarray) -> bytes:
 
 def _transcribe(audio: np.ndarray) -> str:
     float_audio = audio.astype(np.float32) / 32768.0
-    segments, _ = _model.transcribe(float_audio, language="en")
+    # vad_filter skips the silent parts, which also stops the "thank you for watching" lines it invents out of room noise.
+    segments, _ = _model.transcribe(float_audio, language="en", beam_size=1, vad_filter=True,
+                                    initial_prompt=WAKE_PROMPT, condition_on_previous_text=False)
     return " ".join(seg.text for seg in segments).strip().lower()
+
+
+def _wav_for_server(audio: np.ndarray) -> bytes:
+    """What the voice check hears: your speech, without the seconds of room noise around it."""
+    return _to_wav_bytes(wake_logic.trim_to_speech(audio, SAMPLE_RATE))
 
 
 def _send_command(text: str, wav_bytes: bytes, wake_free: bool = False):
@@ -110,7 +127,7 @@ def _send_command(text: str, wav_bytes: bytes, wake_free: bool = False):
             f"{BRAIN_URL}/command",
             headers=device_auth.headers({"Content-Type": "application/json"}),
             json={"text": text, "source": "laptop", "audio_base64": audio_b64, "wake_free": wake_free},
-            timeout=60,
+            timeout=(10, 120),      # 10 s to connect, up to 120 s for the answer (web search + spoken reply can be slow)
         )
         data = resp.json()
         in_translation_mode = bool(data.get("translation_mode_active"))
@@ -125,19 +142,34 @@ def _send_command(text: str, wav_bytes: bytes, wake_free: bool = False):
         print("Could not reach brain server:", e)
 
 
-def _play_reply(audio_b64: str):
-    try:
-        from playsound import playsound
+_play_window = [0.0, 0.0]      # when the last spoken reply played; recordings made then contain Jarvis's own voice
 
+
+def _play_reply(audio_b64: str):
+    global _play_window
+    path = None
+    started = time.time()
+    try:
         audio_bytes = base64.b64decode(audio_b64)
         # Kokoro-82M outputs WAV, not MP3 (Edge-TTS's format) — updated accordingly.
         with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as tmp:
             tmp.write(audio_bytes)
             path = tmp.name
-        playsound(path)
-        os.unlink(path)
+        if sys.platform == "win32":
+            import winsound      # built into Windows: no extra library, and it lets go of the file when it finishes
+            winsound.PlaySound(path, winsound.SND_FILENAME)
+        else:
+            from playsound import playsound
+            playsound(path)
     except Exception as e:
         print("(reply audio playback unavailable:", e, "— reply text was printed above)")
+    finally:
+        _play_window = [started, time.time() + 0.7]
+        if path:
+            try:
+                os.unlink(path)
+            except OSError:
+                pass            # a leftover temp file is harmless; never let cleanup break the listener
 
 
 def _refresh_wake_phrases():
@@ -174,36 +206,52 @@ def _check_due_reminders():
         pass  # just try again next minute
 
 
+def _overlaps_playback(item) -> bool:
+    """True if this recording was made while Jarvis was speaking: it holds Jarvis's own voice, not yours."""
+    return item.start < _play_window[1] and item.end > _play_window[0]
+
+
 def main():
     _refresh_wake_phrases()
     print(f"Wake-word listener active. Say '{WAKE_PHRASES[0].title()}' followed by your command.")
     last_reminder_check = time.time()
+    # Records non-stop in the background, so nothing you say is lost while the previous piece is being understood.
+    feeder = wake_logic.ChunkFeeder(_record_chunk).start()
     while True:
-        chunk = _record_chunk()
-        transcript = _transcribe(chunk)
-        if transcript:
-            if in_translation_mode:
-                # Continuous conversation mode — no wake word, translate everything heard.
-                print("Heard:", transcript)
-                _send_command(transcript, _to_wav_bytes(chunk))
-            else:
-                matched = next((w for w in WAKE_PHRASES if transcript.startswith(w)), None)
-                if matched:
-                    command_text = transcript[len(matched):].strip()
-                    if command_text:
-                        print("Heard:", command_text)
-                        _send_command(command_text, _to_wav_bytes(chunk))
-                elif _lab_active() and len(transcript.split()) >= MIN_LAB_WORDS:
-                    # Lab mode: no wake word needed. The brain checks it is really you and ignores everyone else.
-                    print("Heard (lab mode):", transcript)
-                    _send_command(transcript, _to_wav_bytes(chunk), wake_free=True)
+        try:
+            item = feeder.get(timeout=5)
+        except queue.Empty:
+            item = None
+        if item is not None and not _overlaps_playback(item):
+            chunk = item.audio
+            transcript = _transcribe(chunk)
+            if WAKE_DEBUG:
+                level = int(np.sqrt(np.mean(chunk.astype(np.float64) ** 2))) if chunk.size else 0
+                print(f"(debug) mic level {level}, heard: {transcript!r}")
+            if transcript:
+                if in_translation_mode:
+                    # Continuous conversation mode — no wake word, translate everything heard.
+                    print("Heard:", transcript)
+                    _send_command(transcript, _wav_for_server(chunk))
+                else:
+                    command_text = wake_logic.match_wake(transcript, WAKE_PHRASES)
+                    if command_text is not None:
+                        if command_text:
+                            print("Heard:", command_text)
+                            _send_command(command_text, _wav_for_server(chunk))
+                        else:
+                            # Only the name: do NOT send it. A one-word clip cannot pass the voice check, and every failed
+                            # check counts toward the lock-out.
+                            print("(heard the wake word but no command after it — say both in one go)")
+                    elif _lab_active() and len(transcript.split()) >= MIN_LAB_WORDS:
+                        # Lab mode: no wake word needed. The brain checks it is really you and ignores everyone else.
+                        print("Heard (lab mode):", transcript)
+                        _send_command(transcript, _wav_for_server(chunk), wake_free=True)
 
         if time.time() - last_reminder_check > 60:
             _check_due_reminders()
             _refresh_wake_phrases()
             last_reminder_check = time.time()
-
-        time.sleep(0.1)
 
 
 if __name__ == "__main__":

@@ -72,3 +72,13 @@ def test_laptop_agent_ignores_broken_orders_and_unsafe_links():
     src = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "laptop-agent", "agent.py"), encoding="utf-8").read()
     assert "if not isinstance(data, dict):" in src.split("def on_action(data):")[1][:200]
     assert 'startswith(("http://", "https://"))' in src
+
+
+def test_server_logs_how_long_each_command_took(app_module):
+    import contextlib
+    import io
+    _setup(app_module)
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        _send(app_module, {"text": "hello"})
+    assert "command: HTTP" in buf.getvalue(), buf.getvalue()
