@@ -82,3 +82,8 @@ def test_server_logs_how_long_each_command_took(app_module):
     with contextlib.redirect_stdout(buf):
         _send(app_module, {"text": "hello"})
     assert "command: HTTP" in buf.getvalue(), buf.getvalue()
+
+
+def test_slow_steps_are_timed_in_the_log(app_module):
+    src = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "cloud-server", "app.py"), encoding="utf-8").read()
+    assert '_timed("think", groq_client.generate_reply)' in src and '_timed("speak", tts.synthesize_base64_cached)' in src
