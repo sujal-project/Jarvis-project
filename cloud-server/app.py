@@ -113,20 +113,6 @@ def _log_command_time(resp):
     return resp
 
 
-def _timed(label, fn):
-    """Prints how long a slow step took ('timing: think 6.1s'), so we can see WHERE a slow command spent its time."""
-    import functools
-
-    @functools.wraps(fn)
-    def wrapper(*a, **k):
-        t0 = time.time()
-        try:
-            return fn(*a, **k)
-        finally:
-            print(f"timing: {label} {time.time() - t0:.1f}s", flush=True)
-    return wrapper
-
-
 
 def _cors_origins():
     """Browsers are not supposed to open this socket at all (only your own
@@ -194,8 +180,6 @@ _fixed_lines = action_cache.all_cached() + [
     "Unverified voice attempt via laptop.",
     "Unverified voice attempt via web-portal.",
 ]
-groq_client.generate_reply = _timed("think", groq_client.generate_reply)
-tts.synthesize_base64_cached = _timed("speak", tts.synthesize_base64_cached)
 tts.preload_common_replies(_fixed_lines)
 
 # --- In-memory runtime state ---------------------------------------------
