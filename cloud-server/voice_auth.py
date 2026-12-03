@@ -195,6 +195,17 @@ def owner_status():
             "threshold": owner.get("threshold"), "enrolled_at": owner.get("enrolled_at"), "encrypted": storage_encrypted()}
 
 
+def set_owner_threshold(value: float) -> float:
+    """Change ONLY the pass mark of the existing voiceprint (no re-recording). Always kept between the safe floor and ceiling."""
+    owner = _read(OWNER_PATH)
+    if owner is None:
+        raise ValueError("no owner voiceprint exists yet - enroll first")
+    value = min(max(float(value), THRESHOLD_FLOOR), THRESHOLD_CEIL)
+    owner["threshold"] = round(value, 4)
+    _write(OWNER_PATH, owner)
+    return owner["threshold"]
+
+
 def _as_wav(path: str):
     """(wav_path, is_temp). Accepts m4a / mp3 / ogg / webm / wav — converts anything that is not already a .wav."""
     if path.lower().endswith(".wav"):
@@ -383,12 +394,19 @@ def identify(audio_path: str) -> dict:
 
 if __name__ == "__main__":
     usage = ("Usage:\n  python voice_auth.py enroll <clip1> <clip2> <clip3> [more...]   (wav, m4a, mp3, ogg … all fine)\n"
-             "  python voice_auth.py enroll-folder [folder]   (default: " + SAMPLES_DIR + ")")
-    if len(sys.argv) < 2 or sys.argv[1] not in ("enroll", "enroll-folder") or (sys.argv[1] == "enroll" and len(sys.argv) < 3):
+             "  python voice_auth.py enroll-folder [folder]   (default: " + SAMPLES_DIR + ")\n"
+             "  python voice_auth.py status                   (samples, worst self-match, pass mark)\n"
+             "  python voice_auth.py set-threshold 0.58       (change only the pass mark, between 0.50 and 0.75)")
+    if (len(sys.argv) < 2 or sys.argv[1] not in ("enroll", "enroll-folder", "status", "set-threshold")
+            or (sys.argv[1] in ("enroll", "set-threshold") and len(sys.argv) < 3)):
         print(usage)
         sys.exit(1)
     try:
-        if sys.argv[1] == "enroll-folder":
+        if sys.argv[1] == "status":
+            print(owner_status())
+        elif sys.argv[1] == "set-threshold":
+            print("Pass mark is now", set_owner_threshold(float(sys.argv[2])), "- restart the brain to be sure it is used.")
+        elif sys.argv[1] == "enroll-folder":
             enroll_from_folder(sys.argv[2] if len(sys.argv) > 2 else None, delete_after=os.getenv("ENROLL_DELETE_AFTER", "0") == "1")
         else:
             enroll(sys.argv[2:])

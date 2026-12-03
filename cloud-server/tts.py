@@ -79,12 +79,31 @@ def _synthesize(text: str, speed: float = 1.0) -> bytes:
     return buffer.getvalue()
 
 
+# Speaking is the slow part: on a 2-core server Kokoro needs roughly as long to SAY a reply as the reply takes to hear
+# (measured on the real server: "think" 0.6 s, "speak" 3 to 32 s). So long answers are only SPOKEN in part: the first sentences.
+# The full text is always returned and shown. TTS_MAX_CHARS=0 speaks everything.
+SPEECH_MAX_CHARS = int(os.getenv("TTS_MAX_CHARS", "170"))
+# English punctuation ends a sentence only before a space (so "32.3" survives); Japanese full stops are never followed by one.
+_SENTENCE_END = re.compile(r"[.!?;](?=\s|$)|[\u3002\uff01\uff1f]")
+
+
+def shorten_for_speech(text: str, limit: int | None = None) -> str:
+    limit = SPEECH_MAX_CHARS if limit is None else limit
+    if limit <= 0 or len(text) <= limit:
+        return text
+    cut = text[:limit]
+    ends = [m.end() for m in _SENTENCE_END.finditer(cut)]
+    if ends and ends[-1] >= limit * 0.4:               # end on a full sentence when there is one
+        return cut[:ends[-1]].strip()
+    return cut.rsplit(" ", 1)[0].rstrip(",;:- ") + "."   # otherwise stop at a word
+
+
 def synthesize_base64(text: str, speed: float = 1.0) -> str | None:
     """Returns base64-encoded WAV audio, or None if synthesis fails."""
     if not text:
         return None
     try:
-        audio_bytes = _synthesize(text, speed)
+        audio_bytes = _synthesize(shorten_for_speech(text), speed)
         return base64.b64encode(audio_bytes).decode() if audio_bytes else None
     except Exception:
         # Never let a TTS hiccup break the text reply — Jarvis still answers,
