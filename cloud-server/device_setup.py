@@ -148,7 +148,7 @@ def evaluate_laptop(r: dict) -> list:
                      f"Paired as {r.get('device_name') or 'this laptop'}." if paired else "Still using the shared secret, so this laptop has no name and can't be cut off on its own.",
                      "Say 'Jarvis, pair a new laptop' for a code, then run: python jarvis_setup.py --pair", optional=True))
     # Core: connect, open apps, screenshots
-    miss = missing_libs("socketio", "requests", "pyautogui", "psutil")
+    miss = missing_libs("socketio", "requests", "pyautogui", "psutil", "PIL")
     if miss:
         out.append(_area("core", "Core (connect, open apps, screenshots)", "needs_setup", "Missing: " + ", ".join(miss) + ".",
                          "Run python jarvis_setup.py again — it installs what is missing."))

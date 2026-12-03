@@ -16,7 +16,7 @@ import shutil
 LIBS = {
     "socketio": "socketio", "requests": "requests", "dotenv": "dotenv", "psutil": "psutil", "numpy": "numpy",
     "pyautogui": "pyautogui", "sounddevice": "sounddevice", "faster_whisper": "faster_whisper", "keyboard": "keyboard",
-    "pycaw": "pycaw", "screen_brightness_control": "screen_brightness_control", "cv2": "cv2", "playsound": "playsound",
+    "pycaw": "pycaw", "screen_brightness_control": "screen_brightness_control", "cv2": "cv2", "playsound": "playsound", "PIL": "PIL",
 }
 TOOLS = ("docker", "code", "git", "npm", "ffmpeg", "amixer", "loginctl", "systemctl", "osascript")
 _REALLY_IMPORT = {"sounddevice", "pyautogui"}      # these can be installed yet unusable (no PortAudio / no display), so try them for real

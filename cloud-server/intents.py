@@ -25,6 +25,7 @@ REGISTRY = {
     "clear_temp":      {"room": "laptop", "desc": "Clear temp files / cache / recycle bin on the laptop"},
     "check_memory":    {"room": "laptop", "desc": "Report laptop RAM utilization"},
     "check_disk":      {"room": "laptop", "desc": "Report laptop disk space"},
+    "laptop_battery":  {"room": "laptop", "desc": "Report the LAPTOP's battery percentage and whether it is charging"},
     "reboot_laptop":   {"room": "laptop", "desc": "Reboot the laptop"},
     "sleep_agent":     {"room": "laptop", "desc": "Put the laptop to sleep"},
     "text_to_file":    {"room": "laptop", "desc": "Save spoken/typed text into a .txt file on the laptop"},

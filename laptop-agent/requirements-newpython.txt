@@ -4,6 +4,7 @@
 python-socketio[client]>=5.11.3,<6
 opencv-python>=4.10.0.84,<5
 pyautogui>=0.9.54
+pillow>=10.4.0,<13   # screenshots need it
 requests>=2.32.3,<3
 python-dotenv>=1.0.1,<2
 psutil>=6.0.0,<8

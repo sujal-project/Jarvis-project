@@ -781,6 +781,29 @@ def h_check_memory(d):
         _fail("check_memory", "psutil isn't installed on the laptop agent, sir.")
 
 
+def h_laptop_battery(d):
+    try:
+        import psutil
+        b = psutil.sensors_battery()
+    except Exception:  # noqa: BLE001
+        b = None
+    if b is None:
+        _fail("laptop_battery", "This laptop doesn't report a battery, sir — it may be a desktop.")
+        return
+    pct = int(round(b.percent))
+    if b.power_plugged:
+        text = (f"Laptop battery is full at {pct} percent and plugged in, sir." if pct >= 100
+                else f"Laptop battery is at {pct} percent and charging, sir.")
+    else:
+        text = f"Laptop battery is at {pct} percent, sir."
+        left = b.secsleft
+        if isinstance(left, (int, float)) and left > 0 and left < 24 * 3600:
+            hours, minutes = int(left // 3600), int(left % 3600 // 60)
+            text = text[:-5] + (f", about {hours} hour{'s' if hours != 1 else ''} {minutes} minutes left, sir." if hours
+                                else f", about {minutes} minutes left, sir.")
+    _ok("laptop_battery", text, percent=pct, plugged=bool(b.power_plugged))
+
+
 def h_check_disk(d):
     u = shutil.disk_usage(HOME)
     _ok("check_disk", f"Laptop drive: {_human(u.free)} free of {_human(u.total)} ({u.used * 100 // u.total} percent used).", free=u.free, total=u.total)
@@ -1407,7 +1430,7 @@ def build(ctx):
         "media_play_pause": _media("media_play_pause", "playpause", "Done, sir."), "media_next": _media("media_next", "nexttrack", "Next track, sir."),
         "media_prev": _media("media_prev", "prevtrack", "Previous track, sir."), "now_playing": h_now_playing,
         "show_desktop": h_show_desktop, "close_window": h_close_window, "save_file": h_save_file,
-        "kill_frozen_process": h_kill_frozen_process, "cpu_usage": h_cpu_usage, "check_memory": h_check_memory, "check_disk": h_check_disk,
+        "kill_frozen_process": h_kill_frozen_process, "cpu_usage": h_cpu_usage, "check_memory": h_check_memory, "check_disk": h_check_disk, "laptop_battery": h_laptop_battery,
         "tailscale_status": h_tailscale_status, "ping_check": h_ping_check, "ping": h_ping, "check_port": h_check_port,
         "git_log": h_git_log, "git_push": h_git_push, "run_tests": h_run_tests, "run_build": h_run_build,
         "open_folder": h_open_folder, "open_app_laptop": h_open_app_laptop, "workspace_path": h_workspace_path,

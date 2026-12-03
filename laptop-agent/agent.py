@@ -281,7 +281,10 @@ def h_reboot_laptop(data):
 
 def h_sleep_agent(data):
     cmd = ["rundll32.exe", "powrprof.dll,SetSuspendState", "0,1,0"] if IS_WINDOWS else ["systemctl", "suspend"]
-    _run(cmd, "sleep_agent")
+    # Answer FIRST. Once the laptop is asleep nothing can be sent, so the old order left the server (and the listener)
+    # waiting two minutes for a reply that could never arrive.
+    _result("sleep_agent", True, output="going to sleep")
+    threading.Timer(2.0, lambda: subprocess.Popen(cmd)).start()
 
 
 def h_text_to_file(data):

@@ -693,12 +693,14 @@ def route(text: str, source: str = "laptop") -> Route | None:  # noqa: C901 (a f
         if re.search(r"\b(turn off|disable|switch off|stop)\b", t):
             return R("location_settings", {})
         return R("location_status", {})
-    if re.search(r"\bbattery\b", t) and re.search(r"\b(full|hits full)\b.*\b(alert|tell|announce)|\balert\b.*\bfull\b", t):
+    if re.search(r"\bbattery\b", t) and re.search(r"\b(full|hits full)\b.*\b(alert|tell|announce)|\balert\b.*\bfull\b"
+                                                r"|\b(tell|let me know|notify)\b.*\bwhen\b.*\bfull\b", t):
         return R("battery_full_alert_on", {})
     if re.search(r"\b(charge|battery)\b.*\b(gain|gained|last hour|over the last)\b|\bhow much charge\b", t):
         return R("battery_history", {})
     if re.search(r"\bbattery\b|\bcharging\b|\bcharge level\b", t):
-        return R("get_battery", {})
+        # Words in the sentence win ("my laptop battery"); otherwise the device you are speaking on.
+        return R("get_battery" if dev == "phone" else "laptop_battery", {})
     if re.search(r"\bwi.?fi\b", t) and phone_ctx or re.search(r"\bwi.?fi\b", t) and re.search(r"^is my", t):
         return R("check_wifi", {})
     if re.search(r"\bsignal\b|\bnetwork strength\b", t):
