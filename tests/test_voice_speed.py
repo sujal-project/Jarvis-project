@@ -55,3 +55,10 @@ def test_the_voice_pass_mark_can_be_changed_without_re_recording_and_stays_in_th
             assert va._read(va.OWNER_PATH)["embedding"] == [0.1, 0.2]       # the voiceprint itself is untouched
         finally:
             va.OWNER_PATH = old
+
+
+def test_by_default_the_whole_reply_is_spoken():
+    long = "This is a long answer. " * 40
+    assert tts.SPEECH_MAX_CHARS == 0 or os.getenv("TTS_MAX_CHARS")          # unless the owner set a limit in .env
+    if not os.getenv("TTS_MAX_CHARS"):
+        assert tts.shorten_for_speech(long) == long

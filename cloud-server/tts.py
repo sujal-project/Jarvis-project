@@ -80,9 +80,10 @@ def _synthesize(text: str, speed: float = 1.0) -> bytes:
 
 
 # Speaking is the slow part: on a 2-core server Kokoro needs roughly as long to SAY a reply as the reply takes to hear
-# (measured on the real server: "think" 0.6 s, "speak" 3 to 32 s). So long answers are only SPOKEN in part: the first sentences.
-# The full text is always returned and shown. TTS_MAX_CHARS=0 speaks everything.
-SPEECH_MAX_CHARS = int(os.getenv("TTS_MAX_CHARS", "170"))
+# (measured on the real server: "think" 0.6 s, "speak" 3 to 32 s). By default EVERYTHING is spoken (the owner's choice).
+# To speak only the first sentences of long answers, set TTS_MAX_CHARS=170 (or any number) in the server's .env.
+# The full text is always returned and shown either way.
+SPEECH_MAX_CHARS = int(os.getenv("TTS_MAX_CHARS", "0"))
 # English punctuation ends a sentence only before a space (so "32.3" survives); Japanese full stops are never followed by one.
 _SENTENCE_END = re.compile(r"[.!?;](?=\s|$)|[\u3002\uff01\uff1f]")
 
