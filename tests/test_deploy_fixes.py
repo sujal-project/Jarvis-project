@@ -109,3 +109,9 @@ def test_an_empty_web_search_is_never_answered_from_memory():
     src = _read("cloud-server", "web_search.py")
     assert '"none":' in src and "do not guess from memory" in src
     assert 'print(f"web search: status={status}' in src
+
+
+def test_japanese_speech_has_its_dictionary():
+    docker = _read("cloud-server", "Dockerfile")
+    assert "python -m unidic download" in docker
+    assert docker.index("pip install --no-cache-dir -r requirements.txt") < docker.index("python -m unidic download")
