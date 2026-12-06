@@ -80,7 +80,7 @@ GUEST_FORBIDDEN_INTENTS = {
     # sensors / surveillance
     "capture_webcam", "capture_screen", "secure_perimeter", "describe_webcam",
     "describe_screen", "describe_phone_screen", "panic_beacon", "camera_led",
-    "get_location", "lock_phone", "find_nearest_place", "get_directions",
+    "get_location", "phone_where", "laptop_where", "laptop_location", "lock_phone", "find_nearest_place", "get_directions",
     # private data
     "check_email", "send_email", "check_calendar", "add_calendar_event",
     "add_reminder", "list_reminders", "add_todo", "complete_todo",

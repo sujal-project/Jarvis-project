@@ -734,6 +734,16 @@ def route(text: str, source: str = "laptop") -> Route | None:  # noqa: C901 (a f
         return R("ring_phone", {"seconds": 30})
     if re.search(r"\bwhere\b.*\b(phone|mobile)\b|\b(phone|mobile)\b.*\b(location|coordinates|gps)\b|\bdictate my (mobile )?location\b|\bgps coordinates\b", t):
         return R("phone_where", {})
+    # The LAPTOP's location. Only clear forms, so "where is my project folder on my laptop" is not hijacked.
+    if (re.search(r"\bwhere(?: is|'s|s| s) (my|the|this) (laptop|computer|pc|notebook)\b|\b(laptop|computer|pc|notebook)('s)? (location|coordinates|gps|position)\b"
+                  r"|\b(location|coordinates|gps|position) of (my|the|this) (laptop|computer|pc|notebook)\b"
+                  r"|\b(locate|find) (my|the) (lost |missing )?(laptop|computer|pc|notebook)\b", t)
+            and not re.search(r"\b(phone|mobile)\b", t)):
+        return R("laptop_where", {})
+    # "Where am I?" with no device named: the location of the device you are speaking on (a named device is handled above).
+    if re.search(r"\bwhere am i\b|\bwhere are we\b|\bwhere exactly am i\b|\bwhat('?s| is) my (current |exact )?(location|position|address)\b"
+                 r"|\bwhat (city|town|area|place) (am i|are we) in\b|\btell me my (current )?location\b", t):
+        return R("phone_where" if dev == "phone" else "laptop_where", {})
     if re.search(r"\bmoving\b|\baccelerometer\b|\bmotion\b", t) and phone_ctx:
         return R("get_accelerometer", {})
     if re.search(r"\b(announce|say)\b.*\b(caller|who is calling|incoming call)", t):

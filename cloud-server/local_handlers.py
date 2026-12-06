@@ -276,6 +276,21 @@ def h_phone_where(ctx, text, p, source):
     return f"Your phone is {when} near {place or f'{lat:.4f}, {lon:.4f}'}. Coordinates {lat:.4f}, {lon:.4f}."
 
 
+def h_laptop_where(ctx, text, p, source):
+    """The laptop's location. Windows Location gives a precise fix; if it is switched off the laptop falls back to an
+    estimate from its internet connection, which is only city-level, and we SAY so instead of pretending to be exact."""
+    r = ctx.call_device("laptop", "laptop_location", "where is my laptop", {}, timeout=25)
+    if not r or not r.get("ok") or r.get("lat") is None:
+        return _ok_text(r, "I couldn't work out where the laptop is, sir.")
+    lat, lon = r["lat"], r["lon"]
+    if r.get("method") == "ip":
+        place = r.get("place") or integrations.reverse_geocode(lat, lon)
+        return (f"Your laptop appears to be in {place or f'{lat:.2f}, {lon:.2f}'}, sir. That is only an estimate from its internet "
+                "connection, so it can be several kilometres off. Turn on Windows location for an exact answer.")
+    place = integrations.reverse_geocode(lat, lon)
+    return f"Your laptop is right now near {place or f'{lat:.4f}, {lon:.4f}'}. Coordinates {lat:.4f}, {lon:.4f}."
+
+
 def h_phone_pin(ctx, text, p, source):
     loc = _fresh_location(ctx)
     if not loc:
@@ -901,6 +916,7 @@ def handle(intent, text, p, source, ctx):
         "reset_link": lambda: h_reset_link(ctx, text, p, source),
         "phone_near_laptop": lambda: h_phone_near_laptop(ctx, text, p, source),
         "phone_where": lambda: h_phone_where(ctx, text, p, source),
+        "laptop_where": lambda: h_laptop_where(ctx, text, p, source),
         "phone_pin_on_laptop": lambda: h_phone_pin(ctx, text, p, source),
         "location_history": lambda: h_location_history(ctx, text, p, source),
         "storage_all_nodes": lambda: h_storage_all(ctx, text, p, source),
@@ -977,7 +993,7 @@ LOCAL_INTENTS = {
     "server_stats", "server_ram", "server_cpu", "server_disk", "ws_stats", "connection_report", "cloud_logs", "restart_server",
     "neon_status", "neon_alerts", "proxy_status", "portfolio_latency", "ip_exposure", "traffic_info", "world_time", "rain_forecast",
     "fx_rate", "tech_news", "github_commits", "ping_devices", "cloud_latency", "ecosystem_status", "device_online", "device_count",
-    "refresh_socket_map", "reset_link", "phone_near_laptop", "phone_where", "phone_pin_on_laptop", "location_history",
+    "refresh_socket_map", "reset_link", "phone_near_laptop", "phone_where", "laptop_where", "phone_pin_on_laptop", "location_history",
     "storage_all_nodes", "storage_low_check", "storage_optimize", "memory_count", "memory_topic_count", "memory_top_topics",
     "memory_timeline", "milestones_summary", "memory_first_mention", "memory_protect", "memory_purge_report", "memory_purge_now",
     "memory_backup", "memory_integrity", "check_lifetime_storage", "who_logged_in", "ledger_failed",

@@ -123,6 +123,7 @@ EXTRA = {
     "phone_near_laptop":    (S, "Check if the phone is near the laptop", "Done, sir."),
     "location_history":     (S, "Show the phone's recent location history", "Done, sir."),
     "phone_where":          (S, "Where is my phone right now — say the place / dictate the location", "Done, sir."),
+    "laptop_where":         (S, "Where is my laptop right now — say the place / dictate the location", "Done, sir."),
     "phone_pin_on_laptop":  (S, "Open a map pin of the phone on the laptop screen", "Done, sir."),
     "storage_all_nodes":    (S, "Check available storage space across all devices and the cloud", "Done, sir."),
     "storage_low_check":    (S, "Am I running low on storage space anywhere", "Done, sir."),

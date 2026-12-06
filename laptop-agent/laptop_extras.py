@@ -781,6 +781,50 @@ def h_check_memory(d):
         _fail("check_memory", "psutil isn't installed on the laptop agent, sir.")
 
 
+def _windows_location():
+    """(lat, lon, accuracy_m) from Windows Location Services, or None when it is off / has no fix / is not Windows."""
+    if not IS_WIN:
+        return None
+    script = ("Add-Type -AssemblyName System.Device; $w = New-Object System.Device.Location.GeoCoordinateWatcher('High'); "
+              "$w.Start(); $t = 0; while ($w.Status -ne 'Ready' -and $t -lt 100) { Start-Sleep -Milliseconds 100; $t++ }; "
+              "$l = $w.Position.Location; if ($l.IsUnknown) { 'none' } else { "
+              "[string]::Format([Globalization.CultureInfo]::InvariantCulture, '{0},{1},{2}', $l.Latitude, $l.Longitude, $l.HorizontalAccuracy) }")
+    try:
+        out = subprocess.run(["powershell", "-NoProfile", "-NonInteractive", "-Command", script],
+                             capture_output=True, text=True, timeout=20).stdout.strip().splitlines()[-1:]
+        lat, lon, acc = (float(x) for x in out[0].split(","))
+        if lat != lat or lon != lon:          # NaN
+            return None
+        return lat, lon, acc
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def _ip_location():
+    """Rough, city-level position from the laptop's public internet address, or None. Only used when Windows location is off."""
+    try:
+        import requests
+        j = requests.get("https://ipwho.is/", timeout=6).json()
+        if j.get("success") is False or j.get("latitude") is None:
+            return None
+        place = ", ".join(x for x in (j.get("city"), j.get("region"), j.get("country")) if x)
+        return {"lat": float(j["latitude"]), "lon": float(j["longitude"]), "place": place}
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def h_laptop_location(d):
+    fix = _windows_location()
+    if fix:
+        _ok("laptop_location", "Got the laptop's location, sir.", lat=fix[0], lon=fix[1], accuracy=fix[2], method="windows")
+        return
+    ip = _ip_location()
+    if ip:
+        _ok("laptop_location", "Got a rough location for the laptop, sir.", lat=ip["lat"], lon=ip["lon"], place=ip["place"], method="ip")
+        return
+    _fail("laptop_location", "I couldn't work out where this laptop is, sir. Windows location is off and the internet lookup failed.")
+
+
 def h_laptop_battery(d):
     try:
         import psutil
@@ -1430,7 +1474,7 @@ def build(ctx):
         "media_play_pause": _media("media_play_pause", "playpause", "Done, sir."), "media_next": _media("media_next", "nexttrack", "Next track, sir."),
         "media_prev": _media("media_prev", "prevtrack", "Previous track, sir."), "now_playing": h_now_playing,
         "show_desktop": h_show_desktop, "close_window": h_close_window, "save_file": h_save_file,
-        "kill_frozen_process": h_kill_frozen_process, "cpu_usage": h_cpu_usage, "check_memory": h_check_memory, "check_disk": h_check_disk, "laptop_battery": h_laptop_battery,
+        "kill_frozen_process": h_kill_frozen_process, "cpu_usage": h_cpu_usage, "check_memory": h_check_memory, "check_disk": h_check_disk, "laptop_battery": h_laptop_battery, "laptop_location": h_laptop_location,
         "tailscale_status": h_tailscale_status, "ping_check": h_ping_check, "ping": h_ping, "check_port": h_check_port,
         "git_log": h_git_log, "git_push": h_git_push, "run_tests": h_run_tests, "run_build": h_run_build,
         "open_folder": h_open_folder, "open_app_laptop": h_open_app_laptop, "workspace_path": h_workspace_path,
