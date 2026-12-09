@@ -78,3 +78,28 @@ r = await POST(mk({ text: 'hi' }, ip())); AbortSignal.timeout = realTimeout;
 assert.equal(r.status, 504); assert.match((await r.json()).reply, /took too long/);
 ok('slow upstream -> clean 504 JSON message');
 console.log('ALL ROUTE TESTS PASSED (round 2)');
+
+// ---- round 3: phones send a recording WITHOUT text; the server transcribes it ----
+process.env.RENDER_PROXY_URL = 'https://proxy.example.onrender.com';
+upstream = () => ({ status: 200, json: async () => ({ reply: 'It is ten past ten, sir.' }) });
+calls.length = 0;
+r = await POST(mk({ audio_base64: 'A'.repeat(5000) }, ip()));
+assert.equal(r.status, 200);
+sent = JSON.parse(calls.at(-1).opts.body);
+assert.equal(sent.text, ''); assert.equal(sent.audio_base64.length, 5000); assert.equal(sent.source, 'web-portal');
+ok('a recording alone (no text) is forwarded with empty text');
+
+r = await POST(mk({ text: '   ', audio_base64: 'A'.repeat(5000) }, ip())); assert.equal(r.status, 200);
+ok('blank text plus a recording is accepted as a recording');
+
+for (const [label, body] of [['nothing at all', {}], ['tiny recording only', { audio_base64: 'A'.repeat(500) }],
+  ['text AND oversized audio', { text: 'hi', audio_base64: 'A'.repeat(3_000_001) }], ['audio is not a string', { audio_base64: 12345 }]]) {
+  r = await POST(mk(body, ip())); assert.equal(r.status, 400, label);
+}
+ok('empty requests, tiny recordings and oversized audio are still refused');
+
+calls.length = 0;
+r = await POST(mk({ text: 'what time is it' }, ip())); assert.equal(r.status, 200);
+assert.equal(JSON.parse(calls.at(-1).opts.body).audio_base64, undefined);
+ok('text without a recording still works as before');
+console.log('ALL ROUTE TESTS PASSED (round 3)');

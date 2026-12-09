@@ -528,6 +528,12 @@ def command():
                 return jsonify({"reply": "", "audio_base64": None, "ignored": True, **_lab_fields()})
         elif not text.strip() and source.startswith("phone") and transcript.strip():
             text = transcript   # the phone sent only the recording (wake word, beep, command): the server's own transcript IS the command
+        elif not text.strip() and source == "web-portal" and transcript.strip():
+            # The web terminal on a PHONE cannot use the browser's speech-to-text (the phone lets only one thing hold the
+            # microphone), so it sends only the recording. As with the phone app, the server's own transcript IS the command
+            # (so a stolen recording can only replay what you actually said). A spoken "Jarvis" in front is dropped.
+            found, rest = identity.strip_wake_phrase(transcript)
+            text = (rest if found and rest.strip() else transcript).strip()
         elif ja_mode and transcript.strip():
             text = transcript   # Japanese practice: the phone/browser recognizers are English-only, so trust the server's own transcript
         elif not security.text_matches_audio(text, transcript):

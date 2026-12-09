@@ -16,4 +16,6 @@ export class NextResponse {
 JS
 cp "$HERE/../app/api/log/route.ts" "$T/route.ts"
 cp "$HERE/route.test.mjs" "$T/test.mjs"
-cd "$T" && node --experimental-strip-types --no-warnings test.mjs
+cp "$HERE/../components/audioCapture.ts" "$T/audioCapture.ts"
+cp "$HERE/audio.test.mjs" "$T/audio.test.mjs"
+cd "$T" && node --experimental-strip-types --no-warnings test.mjs && node --experimental-strip-types --no-warnings audio.test.mjs
