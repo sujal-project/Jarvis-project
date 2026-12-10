@@ -113,6 +113,22 @@ def _log_command_time(resp):
     return resp
 
 
+@app.after_request
+def _attach_heard(resp):
+    """When the server transcribed a recording itself, tell the screen what it understood ('heard': ...)."""
+    import json
+    try:
+        heard = getattr(g, "heard", None)
+        if heard and request.path == "/command" and resp.status_code == 200 and resp.is_json:
+            data = resp.get_json(silent=True)
+            if isinstance(data, dict) and "heard" not in data:
+                data["heard"] = heard
+                resp.set_data(json.dumps(data))
+    except Exception:  # noqa: BLE001  (an extra field must never break a command)
+        app.logger.exception("could not attach what was heard")
+    return resp
+
+
 def _timed(label, fn):
     """Prints how long a slow step took ('timing: think 6.1s'), so we can see WHERE a slow command spent its time."""
     import functools
@@ -528,12 +544,14 @@ def command():
                 return jsonify({"reply": "", "audio_base64": None, "ignored": True, **_lab_fields()})
         elif not text.strip() and source.startswith("phone") and transcript.strip():
             text = transcript   # the phone sent only the recording (wake word, beep, command): the server's own transcript IS the command
+            g.heard = text      # sent back so the screen can show what was understood
         elif not text.strip() and source == "web-portal" and transcript.strip():
             # The web terminal on a PHONE cannot use the browser's speech-to-text (the phone lets only one thing hold the
             # microphone), so it sends only the recording. As with the phone app, the server's own transcript IS the command
             # (so a stolen recording can only replay what you actually said). A spoken "Jarvis" in front is dropped.
             found, rest = identity.strip_wake_phrase(transcript)
             text = (rest if found and rest.strip() else transcript).strip()
+            g.heard = text      # sent back so the terminal shows your words, not just "voice command"
         elif ja_mode and transcript.strip():
             text = transcript   # Japanese practice: the phone/browser recognizers are English-only, so trust the server's own transcript
         elif not security.text_matches_audio(text, transcript):

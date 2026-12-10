@@ -102,4 +102,8 @@ calls.length = 0;
 r = await POST(mk({ text: 'what time is it' }, ip())); assert.equal(r.status, 200);
 assert.equal(JSON.parse(calls.at(-1).opts.body).audio_base64, undefined);
 ok('text without a recording still works as before');
+upstream = () => ({ status: 200, json: async () => ({ reply: 'ok', heard: 'what time is it' }) });
+r = await POST(mk({ audio_base64: 'A'.repeat(5000) }, ip()));
+assert.equal((await r.json()).heard, 'what time is it');
+ok('what the server heard is passed back to the screen');
 console.log('ALL ROUTE TESTS PASSED (round 3)');
