@@ -3,6 +3,7 @@ const calls = [];
 let upstream = () => ({ status: 200, json: async () => ({ reply: 'hello sir', audio_base64: 'AAA' }) });
 globalThis.fetch = async (url, opts) => { calls.push({ url, opts }); return upstream(url, opts); };
 process.env.RENDER_PROXY_URL = 'https://proxy.example.onrender.com';
+process.env.RELAY_RETRY_DELAY_MS = '2'; process.env.RELAY_TOTAL_BUDGET_MS = '60'; // fast retries for the tests
 process.env.GATEWAY_SHARED_SECRET = 'gw-secret';
 const { POST } = await import('./route.ts');
 const mk = (body, ip = '1.2.3.4', extra = {}) => ({
@@ -30,12 +31,26 @@ ok('8 bad inputs all answered 400');
 
 // upstream problems
 upstream = () => ({ status: 502, json: async () => { throw new Error('html page'); } });
-r = await POST(mk({ text: 'hi' }, ip())); assert.equal(r.status, 502); assert.equal((await r.json()).reply, 'Upstream relay unreachable.');
+r = await POST(mk({ text: 'hi' }, ip())); assert.equal(r.status, 503); assert.match((await r.json()).reply, /waking up/);
 upstream = () => { throw new Error('network down'); };
-r = await POST(mk({ text: 'hi' }, ip())); assert.equal(r.status, 502);
+r = await POST(mk({ text: 'hi' }, ip())); assert.equal(r.status, 503);
 upstream = () => ({ status: 401, json: async () => ({ reply: 'unauthorized' }) });
 r = await POST(mk({ text: 'hi' }, ip())); assert.equal(r.status, 401);
 ok('proxy down / HTML error / wrong secret: clean JSON, correct status');
+
+// sleeping relay: Render drops the connection, then answers with an HTML wake-up page, then wakes up -> the visitor just gets the answer
+let tries = 0; calls.length = 0;
+upstream = () => { tries++; if (tries === 1) throw new Error('fetch failed'); if (tries === 2) return { status: 503, headers: { get: () => 'text/html' }, json: async () => { throw new Error('html'); } }; return { status: 200, headers: { get: () => 'application/json' }, json: async () => ({ reply: 'awake' }) }; };
+r = await POST(mk({ text: 'hi' }, ip())); assert.equal(r.status, 200); assert.equal((await r.json()).reply, 'awake'); assert.equal(calls.length, 3);
+ok('sleeping relay: retried until it woke up, visitor got the real answer');
+
+// a real JSON answer is final: never retried, so a command can never run twice
+calls.length = 0;
+upstream = () => ({ status: 502, headers: { get: () => 'application/json' }, json: async () => ({ reply: 'Brain unreachable.' }) });
+r = await POST(mk({ text: 'hi' }, ip())); assert.equal(r.status, 502); assert.equal(calls.length, 1);
+upstream = () => ({ status: 401, headers: { get: () => 'application/json' }, json: async () => ({ reply: 'unauthorized' }) });
+calls.length = 0; r = await POST(mk({ text: 'hi' }, ip())); assert.equal(r.status, 401); assert.equal(calls.length, 1);
+ok('JSON answers (even errors) are final and not retried');
 
 // rate limit: 10 per minute per IP, then 429; another visitor unaffected
 upstream = () => ({ status: 200, json: async () => ({ reply: 'ok' }) });
